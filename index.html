@@ -94,7 +94,7 @@
   </div>
 
 <script>
-const API_URL = 'https://raw.githubusercontent.com/terry-eo/ds1017-regen/main/stats.json';
+const API_URL = 'https://fixed-hence-scanning-biographies.trycloudflare.com/api/stats';
 let sortKey = 'priority', sortAsc = true, lastData = null;
 const fmt = n => Number(n||0).toLocaleString('en-US');
 function sortBy(k){ if(sortKey===k) sortAsc=!sortAsc; else { sortKey=k; sortAsc=(k==='name'||k==='priority'); } if(lastData) renderDs(lastData.datasets); }
@@ -153,7 +153,7 @@ function renderDs(list){
 async function poll(){
   try {
     let r;
-    if (API_URL && API_URL !== 'https://raw.githubusercontent.com/terry-eo/ds1017-regen/main/stats.json') {
+    if (API_URL && API_URL !== 'https://fixed-hence-scanning-biographies.trycloudflare.com/api/stats') {
       try {
         r = await fetch(API_URL, {cache: 'no-store'});
         if (!r.ok) throw new Error('HTTP ' + r.status);
