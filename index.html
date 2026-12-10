@@ -153,9 +153,9 @@ function renderDs(list){
 async function poll(){
   try {
     let r;
-    if (API_URL && API_URL !== 'https://fixed-hence-scanning-biographies.trycloudflare.com/api/stats') {
+    if (API_URL && API_URL.startsWith('http')) {
       try {
-        r = await fetch(API_URL, {cache: 'no-store'});
+        r = await fetch(API_URL + '?t=' + Date.now(), {cache: 'no-store'});
         if (!r.ok) throw new Error('HTTP ' + r.status);
       } catch(_) {
         r = await fetch('./stats.json?t=' + Date.now(), {cache: 'no-store'});
