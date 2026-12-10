@@ -1,20 +1,20 @@
 {
   "ready": true,
   "title": "DS1017 Low->High Regen (SGLang Router: manual + min_load)",
-  "updated_at": "2026-12-10 13:50:58 KST",
+  "updated_at": "2026-12-10 13:51:21 KST",
   "manifest_group": "all17",
   "num_clients": 0,
   "elapsed_min": 0.0,
-  "router_registered": 0,
-  "router_healthy": 0,
+  "router_registered": 1,
+  "router_healthy": 1,
   "router_inflight": 0,
   "router_load_min": 0,
   "router_load_max": 0,
-  "servers_unique": 0,
-  "servers_ready": 0,
-  "active_gpus": 0,
+  "servers_unique": 1,
+  "servers_ready": 1,
+  "active_gpus": 8,
   "inflight": 0,
-  "capacity": 0,
+  "capacity": 3072,
   "server_30s_tps": 0,
   "win60s_tps": 0,
   "avg_tps": 0,
@@ -42,7 +42,37 @@
       "empty_pct": 0.0
     }
   },
-  "nodes_detail": [],
+  "nodes_detail": [
+    {
+      "status": "ready",
+      "error": null,
+      "host": "c36f-i07-1-gpu181",
+      "ep": 8,
+      "ready_ranks": 8,
+      "load_s": 337.36,
+      "max_num_seqs_per_gpu": 384,
+      "node_capacity": 3072,
+      "in_flight_total": 0,
+      "in_flight_per_rank": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "completed": 0,
+      "out_tokens_total": 0,
+      "rolling_30s_node_tps": 0.0,
+      "rolling_30s_gpu_tps": 0.0,
+      "accept_pct": 0.0,
+      "router_healthy": true,
+      "router_load": 0,
+      "url": "http://10.61.5.71:8000"
+    }
+  ],
   "datasets": [
     {
       "priority": 1,
@@ -425,6 +455,34 @@
       "win60": 0,
       "srv30": 0,
       "nodes": 0,
+      "rows": 0
+    },
+    {
+      "t": "13:51:02",
+      "win60": 0,
+      "srv30": 0,
+      "nodes": 0,
+      "rows": 0
+    },
+    {
+      "t": "13:51:07",
+      "win60": 0,
+      "srv30": 0,
+      "nodes": 0,
+      "rows": 0
+    },
+    {
+      "t": "13:51:12",
+      "win60": 0,
+      "srv30": 0,
+      "nodes": 0,
+      "rows": 0
+    },
+    {
+      "t": "13:51:17",
+      "win60": 0,
+      "srv30": 0,
+      "nodes": 1,
       "rows": 0
     }
   ]
