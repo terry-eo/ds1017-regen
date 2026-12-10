@@ -1,1396 +1,61 @@
 {
   "ready": true,
   "title": "DS1017 Low->High Regen (SGLang Router: manual + min_load)",
-  "updated_at": "2026-12-10 15:31:33 KST",
+  "updated_at": "2026-12-10 15:45:53 KST",
   "manifest_group": "all17",
   "num_clients": 4,
-  "elapsed_min": 11.8,
+  "elapsed_min": 24.2,
   "router_registered": 46,
   "router_healthy": 46,
-  "router_inflight": 43492,
-  "router_load_min": 944,
-  "router_load_max": 964,
+  "router_inflight": 0,
+  "router_load_min": 0,
+  "router_load_max": 0,
   "servers_unique": 46,
   "servers_ready": 46,
   "active_gpus": 368,
-  "inflight": 43848,
+  "inflight": 5,
   "capacity": 47104,
-  "server_30s_tps": 3700494,
-  "win60s_tps": 3546315,
-  "avg_tps": 2166759,
-  "node_tps": 80446,
-  "gpu_tps": 10056,
-  "session_out_tokens": 1533556153,
-  "avg_out": 5133,
+  "server_30s_tps": 0,
+  "win60s_tps": 24859,
+  "avg_tps": 1794773,
+  "node_tps": 0,
+  "gpu_tps": 0,
+  "session_out_tokens": 2544262042,
+  "avg_out": 5822,
   "target_rows": 1060489,
-  "total_rows_done": 903260,
-  "progress_pct": 85.17,
-  "done_shards": 120,
+  "total_rows_done": 1060491,
+  "progress_pct": 100.0,
+  "done_shards": 197,
   "total_shards": 197,
   "failed_rows": 0,
-  "eta_hours": 0.06,
-  "eta_clock": "12-10 15:35 KST",
-  "accept_pct": 78.7,
+  "eta_hours": 0.0,
+  "eta_clock": "DONE",
+  "accept_pct": 74.8,
   "trunc_pct": 0.0,
-  "empty_pct": 0.0,
+  "empty_pct": 0.01,
   "per_mode": {
     "high": {
-      "rows": 903260,
-      "avg_out": 5133,
-      "accept_pct": 78.7,
+      "rows": 1060491,
+      "avg_out": 5822,
+      "accept_pct": 74.8,
       "trunc_pct": 0.0,
-      "empty_pct": 0.0
+      "empty_pct": 0.01
     }
   },
-  "nodes_detail": [
-    {
-      "status": "ready",
-      "error": null,
-      "host": "c36f-a03-4-gpu016",
-      "ep": 8,
-      "ready_ranks": 8,
-      "load_s": 347.47,
-      "max_num_seqs_per_gpu": 384,
-      "node_capacity": 3072,
-      "in_flight_total": 955,
-      "in_flight_per_rank": [
-        120,
-        119,
-        119,
-        120,
-        120,
-        119,
-        119,
-        119
-      ],
-      "completed": 41734,
-      "out_tokens_total": 346043715,
-      "rolling_30s_node_tps": 91029.3,
-      "rolling_30s_gpu_tps": 11378.7,
-      "accept_pct": 78.57,
-      "router_healthy": true,
-      "router_load": 944,
-      "url": "http://10.61.1.34:8000"
-    },
-    {
-      "status": "ready",
-      "error": null,
-      "host": "c36f-a03-5-gpu017",
-      "ep": 8,
-      "ready_ranks": 8,
-      "load_s": 1205.76,
-      "max_num_seqs_per_gpu": 384,
-      "node_capacity": 3072,
-      "in_flight_total": 952,
-      "in_flight_per_rank": [
-        119,
-        119,
-        119,
-        119,
-        119,
-        119,
-        119,
-        119
-      ],
-      "completed": 28260,
-      "out_tokens_total": 240152103,
-      "rolling_30s_node_tps": 90791.8,
-      "rolling_30s_gpu_tps": 11349.0,
-      "accept_pct": 76.12,
-      "router_healthy": true,
-      "router_load": 944,
-      "url": "http://10.61.1.35:8000"
-    },
-    {
-      "status": "ready",
-      "error": null,
-      "host": "c36f-a03-6-gpu018",
-      "ep": 8,
-      "ready_ranks": 8,
-      "load_s": 335.06,
-      "max_num_seqs_per_gpu": 384,
-      "node_capacity": 3072,
-      "in_flight_total": 952,
-      "in_flight_per_rank": [
-        119,
-        119,
-        119,
-        119,
-        119,
-        119,
-        118,
-        120
-      ],
-      "completed": 42823,
-      "out_tokens_total": 354714742,
-      "rolling_30s_node_tps": 88498.3,
-      "rolling_30s_gpu_tps": 11062.3,
-      "accept_pct": 77.85,
-      "router_healthy": true,
-      "router_load": 944,
-      "url": "http://10.61.1.36:8000"
-    },
-    {
-      "status": "ready",
-      "error": null,
-      "host": "c36f-a06-2-gpu032",
-      "ep": 8,
-      "ready_ranks": 8,
-      "load_s": 347.1,
-      "max_num_seqs_per_gpu": 384,
-      "node_capacity": 3072,
-      "in_flight_total": 947,
-      "in_flight_per_rank": [
-        119,
-        119,
-        119,
-        119,
-        119,
-        117,
-        118,
-        117
-      ],
-      "completed": 42703,
-      "out_tokens_total": 349884352,
-      "rolling_30s_node_tps": 80070.0,
-      "rolling_30s_gpu_tps": 10008.8,
-      "accept_pct": 77.96,
-      "router_healthy": true,
-      "router_load": 945,
-      "url": "http://10.61.1.62:8000"
-    },
-    {
-      "status": "ready",
-      "error": null,
-      "host": "c36f-c01-5-gpu053",
-      "ep": 8,
-      "ready_ranks": 8,
-      "load_s": 841.18,
-      "max_num_seqs_per_gpu": 384,
-      "node_capacity": 3072,
-      "in_flight_total": 955,
-      "in_flight_per_rank": [
-        119,
-        119,
-        119,
-        120,
-        119,
-        120,
-        120,
-        119
-      ],
-      "completed": 6743,
-      "out_tokens_total": 37212145,
-      "rolling_30s_node_tps": 84109.4,
-      "rolling_30s_gpu_tps": 10513.7,
-      "accept_pct": 76.16,
-      "router_healthy": true,
-      "router_load": 945,
-      "url": "http://10.61.2.15:8000"
-    },
-    {
-      "status": "ready",
-      "error": null,
-      "host": "c36f-c01-6-gpu054",
-      "ep": 8,
-      "ready_ranks": 8,
-      "load_s": 349.28,
-      "max_num_seqs_per_gpu": 384,
-      "node_capacity": 3072,
-      "in_flight_total": 951,
-      "in_flight_per_rank": [
-        120,
-        120,
-        118,
-        118,
-        119,
-        120,
-        118,
-        118
-      ],
-      "completed": 42281,
-      "out_tokens_total": 352204106,
-      "rolling_30s_node_tps": 77194.7,
-      "rolling_30s_gpu_tps": 9649.3,
-      "accept_pct": 77.98,
-      "router_healthy": true,
-      "router_load": 945,
-      "url": "http://10.61.2.16:8000"
-    },
-    {
-      "status": "ready",
-      "error": null,
-      "host": "c36f-c02-2-gpu056",
-      "ep": 8,
-      "ready_ranks": 8,
-      "load_s": 834.53,
-      "max_num_seqs_per_gpu": 384,
-      "node_capacity": 3072,
-      "in_flight_total": 950,
-      "in_flight_per_rank": [
-        118,
-        119,
-        118,
-        119,
-        119,
-        119,
-        118,
-        120
-      ],
-      "completed": 7265,
-      "out_tokens_total": 38904852,
-      "rolling_30s_node_tps": 91428.3,
-      "rolling_30s_gpu_tps": 11428.5,
-      "accept_pct": 76.65,
-      "router_healthy": true,
-      "router_load": 945,
-      "url": "http://10.61.2.22:8000"
-    },
-    {
-      "status": "ready",
-      "error": null,
-      "host": "c36f-c02-3-gpu057",
-      "ep": 8,
-      "ready_ranks": 8,
-      "load_s": 843.03,
-      "max_num_seqs_per_gpu": 384,
-      "node_capacity": 3072,
-      "in_flight_total": 955,
-      "in_flight_per_rank": [
-        119,
-        120,
-        120,
-        119,
-        118,
-        120,
-        119,
-        120
-      ],
-      "completed": 7358,
-      "out_tokens_total": 38905080,
-      "rolling_30s_node_tps": 87289.2,
-      "rolling_30s_gpu_tps": 10911.1,
-      "accept_pct": 77.47,
-      "router_healthy": true,
-      "router_load": 945,
-      "url": "http://10.61.2.23:8000"
-    },
-    {
-      "status": "ready",
-      "error": null,
-      "host": "c36f-c02-4-gpu058",
-      "ep": 8,
-      "ready_ranks": 8,
-      "load_s": 839.23,
-      "max_num_seqs_per_gpu": 384,
-      "node_capacity": 3072,
-      "in_flight_total": 953,
-      "in_flight_per_rank": [
-        119,
-        120,
-        120,
-        120,
-        118,
-        119,
-        118,
-        119
-      ],
-      "completed": 6926,
-      "out_tokens_total": 35889184,
-      "rolling_30s_node_tps": 75099.6,
-      "rolling_30s_gpu_tps": 9387.4,
-      "accept_pct": 76.9,
-      "router_healthy": true,
-      "router_load": 945,
-      "url": "http://10.61.2.24:8000"
-    },
-    {
-      "status": "ready",
-      "error": null,
-      "host": "c36f-c06-1-gpu079",
-      "ep": 8,
-      "ready_ranks": 8,
-      "load_s": 841.0,
-      "max_num_seqs_per_gpu": 384,
-      "node_capacity": 3072,
-      "in_flight_total": 954,
-      "in_flight_per_rank": [
-        119,
-        120,
-        119,
-        119,
-        119,
-        120,
-        119,
-        119
-      ],
-      "completed": 6821,
-      "out_tokens_total": 36845076,
-      "rolling_30s_node_tps": 77902.9,
-      "rolling_30s_gpu_tps": 9737.9,
-      "accept_pct": 76.77,
-      "router_healthy": true,
-      "router_load": 945,
-      "url": "http://10.61.2.61:8000"
-    },
-    {
-      "status": "ready",
-      "error": null,
-      "host": "c36f-c06-2-gpu080",
-      "ep": 8,
-      "ready_ranks": 8,
-      "load_s": 845.2,
-      "max_num_seqs_per_gpu": 384,
-      "node_capacity": 3072,
-      "in_flight_total": 951,
-      "in_flight_per_rank": [
-        119,
-        120,
-        119,
-        119,
-        118,
-        119,
-        119,
-        118
-      ],
-      "completed": 7014,
-      "out_tokens_total": 36156285,
-      "rolling_30s_node_tps": 79645.1,
-      "rolling_30s_gpu_tps": 9955.6,
-      "accept_pct": 76.79,
-      "router_healthy": true,
-      "router_load": 944,
-      "url": "http://10.61.2.62:8000"
-    },
-    {
-      "status": "ready",
-      "error": null,
-      "host": "c36f-c08-3-gpu093",
-      "ep": 8,
-      "ready_ranks": 8,
-      "load_s": 853.6,
-      "max_num_seqs_per_gpu": 384,
-      "node_capacity": 3072,
-      "in_flight_total": 964,
-      "in_flight_per_rank": [
-        120,
-        121,
-        120,
-        122,
-        121,
-        120,
-        120,
-        120
-      ],
-      "completed": 4295,
-      "out_tokens_total": 18286366,
-      "rolling_30s_node_tps": 64118.3,
-      "rolling_30s_gpu_tps": 8014.8,
-      "accept_pct": 76.94,
-      "router_healthy": true,
-      "router_load": 964,
-      "url": "http://10.61.2.83:8000"
-    },
-    {
-      "status": "ready",
-      "error": null,
-      "host": "c36f-c08-4-gpu094",
-      "ep": 8,
-      "ready_ranks": 8,
-      "load_s": 837.33,
-      "max_num_seqs_per_gpu": 384,
-      "node_capacity": 3072,
-      "in_flight_total": 947,
-      "in_flight_per_rank": [
-        117,
-        117,
-        119,
-        119,
-        119,
-        117,
-        119,
-        120
-      ],
-      "completed": 7194,
-      "out_tokens_total": 38714153,
-      "rolling_30s_node_tps": 96569.1,
-      "rolling_30s_gpu_tps": 12071.1,
-      "accept_pct": 77.19,
-      "router_healthy": true,
-      "router_load": 944,
-      "url": "http://10.61.2.84:8000"
-    },
-    {
-      "status": "ready",
-      "error": null,
-      "host": "c36f-c08-5-gpu095",
-      "ep": 8,
-      "ready_ranks": 8,
-      "load_s": 830.88,
-      "max_num_seqs_per_gpu": 384,
-      "node_capacity": 3072,
-      "in_flight_total": 954,
-      "in_flight_per_rank": [
-        119,
-        119,
-        120,
-        119,
-        119,
-        119,
-        120,
-        119
-      ],
-      "completed": 6875,
-      "out_tokens_total": 37388561,
-      "rolling_30s_node_tps": 92794.9,
-      "rolling_30s_gpu_tps": 11599.4,
-      "accept_pct": 75.81,
-      "router_healthy": true,
-      "router_load": 945,
-      "url": "http://10.61.2.85:8000"
-    },
-    {
-      "status": "ready",
-      "error": null,
-      "host": "c36f-c08-6-gpu096",
-      "ep": 8,
-      "ready_ranks": 8,
-      "load_s": 845.77,
-      "max_num_seqs_per_gpu": 384,
-      "node_capacity": 3072,
-      "in_flight_total": 956,
-      "in_flight_per_rank": [
-        119,
-        119,
-        120,
-        120,
-        120,
-        120,
-        118,
-        120
-      ],
-      "completed": 6604,
-      "out_tokens_total": 34685691,
-      "rolling_30s_node_tps": 77037.0,
-      "rolling_30s_gpu_tps": 9629.6,
-      "accept_pct": 76.6,
-      "router_healthy": true,
-      "router_load": 944,
-      "url": "http://10.61.2.86:8000"
-    },
-    {
-      "status": "ready",
-      "error": null,
-      "host": "c36f-g01-1-gpu097",
-      "ep": 8,
-      "ready_ranks": 8,
-      "load_s": 841.32,
-      "max_num_seqs_per_gpu": 384,
-      "node_capacity": 3072,
-      "in_flight_total": 960,
-      "in_flight_per_rank": [
-        121,
-        120,
-        120,
-        120,
-        120,
-        121,
-        119,
-        119
-      ],
-      "completed": 6726,
-      "out_tokens_total": 34868602,
-      "rolling_30s_node_tps": 81166.0,
-      "rolling_30s_gpu_tps": 10145.7,
-      "accept_pct": 77.14,
-      "router_healthy": true,
-      "router_load": 950,
-      "url": "http://10.61.4.11:8000"
-    },
-    {
-      "status": "ready",
-      "error": null,
-      "host": "c36f-g01-3-gpu099",
-      "ep": 8,
-      "ready_ranks": 8,
-      "load_s": 1208.96,
-      "max_num_seqs_per_gpu": 384,
-      "node_capacity": 3072,
-      "in_flight_total": 955,
-      "in_flight_per_rank": [
-        119,
-        119,
-        119,
-        120,
-        120,
-        119,
-        120,
-        119
-      ],
-      "completed": 28110,
-      "out_tokens_total": 236926084,
-      "rolling_30s_node_tps": 79229.9,
-      "rolling_30s_gpu_tps": 9903.7,
-      "accept_pct": 75.92,
-      "router_healthy": true,
-      "router_load": 944,
-      "url": "http://10.61.4.13:8000"
-    },
-    {
-      "status": "ready",
-      "error": null,
-      "host": "c36f-g01-4-gpu100",
-      "ep": 8,
-      "ready_ranks": 8,
-      "load_s": 4176.27,
-      "max_num_seqs_per_gpu": 384,
-      "node_capacity": 3072,
-      "in_flight_total": 961,
-      "in_flight_per_rank": [
-        120,
-        121,
-        121,
-        120,
-        119,
-        120,
-        120,
-        120
-      ],
-      "completed": 9205,
-      "out_tokens_total": 57372071,
-      "rolling_30s_node_tps": 70210.6,
-      "rolling_30s_gpu_tps": 8776.3,
-      "accept_pct": 77.55,
-      "router_healthy": true,
-      "router_load": 946,
-      "url": "http://10.61.4.14:8000"
-    },
-    {
-      "status": "ready",
-      "error": null,
-      "host": "c36f-g01-5-gpu101",
-      "ep": 8,
-      "ready_ranks": 8,
-      "load_s": 834.4,
-      "max_num_seqs_per_gpu": 384,
-      "node_capacity": 3072,
-      "in_flight_total": 957,
-      "in_flight_per_rank": [
-        119,
-        119,
-        121,
-        121,
-        120,
-        117,
-        119,
-        121
-      ],
-      "completed": 6659,
-      "out_tokens_total": 35556820,
-      "rolling_30s_node_tps": 75610.6,
-      "rolling_30s_gpu_tps": 9451.3,
-      "accept_pct": 77.16,
-      "router_healthy": true,
-      "router_load": 945,
-      "url": "http://10.61.4.15:8000"
-    },
-    {
-      "status": "ready",
-      "error": null,
-      "host": "c36f-g01-6-gpu102",
-      "ep": 8,
-      "ready_ranks": 8,
-      "load_s": 845.9,
-      "max_num_seqs_per_gpu": 384,
-      "node_capacity": 3072,
-      "in_flight_total": 946,
-      "in_flight_per_rank": [
-        118,
-        119,
-        118,
-        118,
-        118,
-        119,
-        118,
-        118
-      ],
-      "completed": 4623,
-      "out_tokens_total": 18569373,
-      "rolling_30s_node_tps": 81680.0,
-      "rolling_30s_gpu_tps": 10210.0,
-      "accept_pct": 79.17,
-      "router_healthy": true,
-      "router_load": 946,
-      "url": "http://10.61.4.16:8000"
-    },
-    {
-      "status": "ready",
-      "error": null,
-      "host": "c36f-g04-4-gpu118",
-      "ep": 8,
-      "ready_ranks": 8,
-      "load_s": 1224.02,
-      "max_num_seqs_per_gpu": 384,
-      "node_capacity": 3072,
-      "in_flight_total": 950,
-      "in_flight_per_rank": [
-        119,
-        118,
-        120,
-        118,
-        118,
-        119,
-        119,
-        119
-      ],
-      "completed": 27987,
-      "out_tokens_total": 236609307,
-      "rolling_30s_node_tps": 82587.6,
-      "rolling_30s_gpu_tps": 10323.4,
-      "accept_pct": 76.72,
-      "router_healthy": true,
-      "router_load": 944,
-      "url": "http://10.61.4.44:8000"
-    },
-    {
-      "status": "ready",
-      "error": null,
-      "host": "c36f-g04-5-gpu119",
-      "ep": 8,
-      "ready_ranks": 8,
-      "load_s": 1205.63,
-      "max_num_seqs_per_gpu": 384,
-      "node_capacity": 3072,
-      "in_flight_total": 956,
-      "in_flight_per_rank": [
-        119,
-        120,
-        119,
-        119,
-        121,
-        119,
-        119,
-        120
-      ],
-      "completed": 28325,
-      "out_tokens_total": 239650285,
-      "rolling_30s_node_tps": 85209.3,
-      "rolling_30s_gpu_tps": 10651.2,
-      "accept_pct": 76.77,
-      "router_healthy": true,
-      "router_load": 945,
-      "url": "http://10.61.4.45:8000"
-    },
-    {
-      "status": "ready",
-      "error": null,
-      "host": "c36f-g04-6-gpu120",
-      "ep": 8,
-      "ready_ranks": 8,
-      "load_s": 341.01,
-      "max_num_seqs_per_gpu": 384,
-      "node_capacity": 3072,
-      "in_flight_total": 952,
-      "in_flight_per_rank": [
-        119,
-        119,
-        118,
-        120,
-        119,
-        119,
-        119,
-        119
-      ],
-      "completed": 44145,
-      "out_tokens_total": 368420187,
-      "rolling_30s_node_tps": 71854.3,
-      "rolling_30s_gpu_tps": 8981.8,
-      "accept_pct": 78.42,
-      "router_healthy": true,
-      "router_load": 946,
-      "url": "http://10.61.4.46:8000"
-    },
-    {
-      "status": "ready",
-      "error": null,
-      "host": "c36f-g05-1-gpu121",
-      "ep": 8,
-      "ready_ranks": 8,
-      "load_s": 346.16,
-      "max_num_seqs_per_gpu": 384,
-      "node_capacity": 3072,
-      "in_flight_total": 950,
-      "in_flight_per_rank": [
-        118,
-        119,
-        119,
-        119,
-        119,
-        119,
-        119,
-        118
-      ],
-      "completed": 43288,
-      "out_tokens_total": 355968122,
-      "rolling_30s_node_tps": 89391.7,
-      "rolling_30s_gpu_tps": 11174.0,
-      "accept_pct": 77.3,
-      "router_healthy": true,
-      "router_load": 944,
-      "url": "http://10.61.4.51:8000"
-    },
-    {
-      "status": "ready",
-      "error": null,
-      "host": "c36f-g05-2-gpu122",
-      "ep": 8,
-      "ready_ranks": 8,
-      "load_s": 846.29,
-      "max_num_seqs_per_gpu": 384,
-      "node_capacity": 3072,
-      "in_flight_total": 946,
-      "in_flight_per_rank": [
-        118,
-        117,
-        118,
-        118,
-        119,
-        119,
-        118,
-        119
-      ],
-      "completed": 4568,
-      "out_tokens_total": 19015626,
-      "rolling_30s_node_tps": 80034.6,
-      "rolling_30s_gpu_tps": 10004.3,
-      "accept_pct": 77.7,
-      "router_healthy": true,
-      "router_load": 946,
-      "url": "http://10.61.4.52:8000"
-    },
-    {
-      "status": "ready",
-      "error": null,
-      "host": "c36f-g05-3-gpu123",
-      "ep": 8,
-      "ready_ranks": 8,
-      "load_s": 837.8,
-      "max_num_seqs_per_gpu": 384,
-      "node_capacity": 3072,
-      "in_flight_total": 954,
-      "in_flight_per_rank": [
-        118,
-        120,
-        120,
-        120,
-        119,
-        119,
-        119,
-        119
-      ],
-      "completed": 6926,
-      "out_tokens_total": 36346969,
-      "rolling_30s_node_tps": 68164.8,
-      "rolling_30s_gpu_tps": 8520.6,
-      "accept_pct": 75.27,
-      "router_healthy": true,
-      "router_load": 944,
-      "url": "http://10.61.4.53:8000"
-    },
-    {
-      "status": "ready",
-      "error": null,
-      "host": "c36f-g05-4-gpu124",
-      "ep": 8,
-      "ready_ranks": 8,
-      "load_s": 846.12,
-      "max_num_seqs_per_gpu": 384,
-      "node_capacity": 3072,
-      "in_flight_total": 945,
-      "in_flight_per_rank": [
-        118,
-        119,
-        118,
-        118,
-        118,
-        118,
-        117,
-        119
-      ],
-      "completed": 4734,
-      "out_tokens_total": 20218312,
-      "rolling_30s_node_tps": 76241.3,
-      "rolling_30s_gpu_tps": 9530.2,
-      "accept_pct": 77.19,
-      "router_healthy": true,
-      "router_load": 945,
-      "url": "http://10.61.4.54:8000"
-    },
-    {
-      "status": "ready",
-      "error": null,
-      "host": "c36f-g05-5-gpu125",
-      "ep": 8,
-      "ready_ranks": 8,
-      "load_s": 840.83,
-      "max_num_seqs_per_gpu": 384,
-      "node_capacity": 3072,
-      "in_flight_total": 949,
-      "in_flight_per_rank": [
-        119,
-        119,
-        118,
-        118,
-        120,
-        117,
-        119,
-        119
-      ],
-      "completed": 6673,
-      "out_tokens_total": 35051272,
-      "rolling_30s_node_tps": 79867.6,
-      "rolling_30s_gpu_tps": 9983.4,
-      "accept_pct": 76.78,
-      "router_healthy": true,
-      "router_load": 945,
-      "url": "http://10.61.4.55:8000"
-    },
-    {
-      "status": "ready",
-      "error": null,
-      "host": "c36f-g05-6-gpu126",
-      "ep": 8,
-      "ready_ranks": 8,
-      "load_s": 845.04,
-      "max_num_seqs_per_gpu": 384,
-      "node_capacity": 3072,
-      "in_flight_total": 945,
-      "in_flight_per_rank": [
-        117,
-        118,
-        118,
-        119,
-        119,
-        118,
-        118,
-        118
-      ],
-      "completed": 4422,
-      "out_tokens_total": 18259548,
-      "rolling_30s_node_tps": 90449.2,
-      "rolling_30s_gpu_tps": 11306.1,
-      "accept_pct": 78.31,
-      "router_healthy": true,
-      "router_load": 945,
-      "url": "http://10.61.4.56:8000"
-    },
-    {
-      "status": "ready",
-      "error": null,
-      "host": "c36f-g06-5-gpu131",
-      "ep": 8,
-      "ready_ranks": 8,
-      "load_s": 834.76,
-      "max_num_seqs_per_gpu": 384,
-      "node_capacity": 3072,
-      "in_flight_total": 954,
-      "in_flight_per_rank": [
-        119,
-        120,
-        120,
-        120,
-        119,
-        119,
-        119,
-        118
-      ],
-      "completed": 6960,
-      "out_tokens_total": 37046193,
-      "rolling_30s_node_tps": 87353.7,
-      "rolling_30s_gpu_tps": 10919.2,
-      "accept_pct": 77.17,
-      "router_healthy": true,
-      "router_load": 946,
-      "url": "http://10.61.4.65:8000"
-    },
-    {
-      "status": "ready",
-      "error": null,
-      "host": "c36f-g06-6-gpu132",
-      "ep": 8,
-      "ready_ranks": 8,
-      "load_s": 846.24,
-      "max_num_seqs_per_gpu": 384,
-      "node_capacity": 3072,
-      "in_flight_total": 946,
-      "in_flight_per_rank": [
-        118,
-        118,
-        119,
-        118,
-        118,
-        118,
-        118,
-        119
-      ],
-      "completed": 4372,
-      "out_tokens_total": 18443704,
-      "rolling_30s_node_tps": 65614.2,
-      "rolling_30s_gpu_tps": 8201.8,
-      "accept_pct": 77.78,
-      "router_healthy": true,
-      "router_load": 946,
-      "url": "http://10.61.4.66:8000"
-    },
-    {
-      "status": "ready",
-      "error": null,
-      "host": "c36f-g07-2-gpu134",
-      "ep": 8,
-      "ready_ranks": 8,
-      "load_s": 346.17,
-      "max_num_seqs_per_gpu": 384,
-      "node_capacity": 3072,
-      "in_flight_total": 958,
-      "in_flight_per_rank": [
-        120,
-        119,
-        119,
-        120,
-        121,
-        119,
-        120,
-        120
-      ],
-      "completed": 42283,
-      "out_tokens_total": 351830943,
-      "rolling_30s_node_tps": 79091.3,
-      "rolling_30s_gpu_tps": 9886.4,
-      "accept_pct": 77.4,
-      "router_healthy": true,
-      "router_load": 945,
-      "url": "http://10.61.4.72:8000"
-    },
-    {
-      "status": "ready",
-      "error": null,
-      "host": "c36f-g07-3-gpu135",
-      "ep": 8,
-      "ready_ranks": 8,
-      "load_s": 343.85,
-      "max_num_seqs_per_gpu": 384,
-      "node_capacity": 3072,
-      "in_flight_total": 957,
-      "in_flight_per_rank": [
-        119,
-        120,
-        119,
-        121,
-        119,
-        121,
-        119,
-        119
-      ],
-      "completed": 43935,
-      "out_tokens_total": 358457267,
-      "rolling_30s_node_tps": 73626.0,
-      "rolling_30s_gpu_tps": 9203.2,
-      "accept_pct": 77.48,
-      "router_healthy": true,
-      "router_load": 946,
-      "url": "http://10.61.4.73:8000"
-    },
-    {
-      "status": "ready",
-      "error": null,
-      "host": "c36f-g08-2-gpu140",
-      "ep": 8,
-      "ready_ranks": 8,
-      "load_s": 353.23,
-      "max_num_seqs_per_gpu": 384,
-      "node_capacity": 3072,
-      "in_flight_total": 953,
-      "in_flight_per_rank": [
-        119,
-        117,
-        117,
-        121,
-        120,
-        120,
-        119,
-        120
-      ],
-      "completed": 41214,
-      "out_tokens_total": 342662701,
-      "rolling_30s_node_tps": 77503.3,
-      "rolling_30s_gpu_tps": 9687.9,
-      "accept_pct": 79.13,
-      "router_healthy": true,
-      "router_load": 945,
-      "url": "http://10.61.4.82:8000"
-    },
-    {
-      "status": "ready",
-      "error": null,
-      "host": "c36f-g08-3-gpu141",
-      "ep": 8,
-      "ready_ranks": 8,
-      "load_s": 1214.53,
-      "max_num_seqs_per_gpu": 384,
-      "node_capacity": 3072,
-      "in_flight_total": 952,
-      "in_flight_per_rank": [
-        119,
-        119,
-        119,
-        119,
-        120,
-        119,
-        118,
-        119
-      ],
-      "completed": 28001,
-      "out_tokens_total": 235123523,
-      "rolling_30s_node_tps": 76111.4,
-      "rolling_30s_gpu_tps": 9513.9,
-      "accept_pct": 77.99,
-      "router_healthy": true,
-      "router_load": 946,
-      "url": "http://10.61.4.83:8000"
-    },
-    {
-      "status": "ready",
-      "error": null,
-      "host": "c36f-g08-4-gpu142",
-      "ep": 8,
-      "ready_ranks": 8,
-      "load_s": 1210.91,
-      "max_num_seqs_per_gpu": 384,
-      "node_capacity": 3072,
-      "in_flight_total": 963,
-      "in_flight_per_rank": [
-        121,
-        119,
-        121,
-        121,
-        120,
-        120,
-        120,
-        121
-      ],
-      "completed": 28243,
-      "out_tokens_total": 236784261,
-      "rolling_30s_node_tps": 69817.9,
-      "rolling_30s_gpu_tps": 8727.2,
-      "accept_pct": 78.57,
-      "router_healthy": true,
-      "router_load": 945,
-      "url": "http://10.61.4.84:8000"
-    },
-    {
-      "status": "ready",
-      "error": null,
-      "host": "c36f-g08-5-gpu143",
-      "ep": 8,
-      "ready_ranks": 8,
-      "load_s": 1209.0,
-      "max_num_seqs_per_gpu": 384,
-      "node_capacity": 3072,
-      "in_flight_total": 956,
-      "in_flight_per_rank": [
-        120,
-        119,
-        119,
-        120,
-        119,
-        119,
-        120,
-        120
-      ],
-      "completed": 28347,
-      "out_tokens_total": 236894137,
-      "rolling_30s_node_tps": 91166.4,
-      "rolling_30s_gpu_tps": 11395.8,
-      "accept_pct": 77.22,
-      "router_healthy": true,
-      "router_load": 946,
-      "url": "http://10.61.4.85:8000"
-    },
-    {
-      "status": "ready",
-      "error": null,
-      "host": "c36f-g08-6-gpu144",
-      "ep": 8,
-      "ready_ranks": 8,
-      "load_s": 1214.1,
-      "max_num_seqs_per_gpu": 384,
-      "node_capacity": 3072,
-      "in_flight_total": 954,
-      "in_flight_per_rank": [
-        119,
-        119,
-        119,
-        119,
-        120,
-        119,
-        119,
-        120
-      ],
-      "completed": 28272,
-      "out_tokens_total": 237406323,
-      "rolling_30s_node_tps": 89279.9,
-      "rolling_30s_gpu_tps": 11160.0,
-      "accept_pct": 77.64,
-      "router_healthy": true,
-      "router_load": 945,
-      "url": "http://10.61.4.86:8000"
-    },
-    {
-      "status": "ready",
-      "error": null,
-      "host": "c36f-i01-1-gpu145",
-      "ep": 8,
-      "ready_ranks": 8,
-      "load_s": 1213.62,
-      "max_num_seqs_per_gpu": 384,
-      "node_capacity": 3072,
-      "in_flight_total": 951,
-      "in_flight_per_rank": [
-        118,
-        119,
-        119,
-        119,
-        119,
-        119,
-        118,
-        120
-      ],
-      "completed": 28362,
-      "out_tokens_total": 237197531,
-      "rolling_30s_node_tps": 89868.3,
-      "rolling_30s_gpu_tps": 11233.5,
-      "accept_pct": 77.2,
-      "router_healthy": true,
-      "router_load": 945,
-      "url": "http://10.61.5.11:8000"
-    },
-    {
-      "status": "ready",
-      "error": null,
-      "host": "c36f-i01-4-gpu148",
-      "ep": 8,
-      "ready_ranks": 8,
-      "load_s": 1301.33,
-      "max_num_seqs_per_gpu": 384,
-      "node_capacity": 3072,
-      "in_flight_total": 953,
-      "in_flight_per_rank": [
-        119,
-        119,
-        119,
-        120,
-        119,
-        119,
-        119,
-        119
-      ],
-      "completed": 27998,
-      "out_tokens_total": 237508026,
-      "rolling_30s_node_tps": 79047.9,
-      "rolling_30s_gpu_tps": 9881.0,
-      "accept_pct": 76.45,
-      "router_healthy": true,
-      "router_load": 945,
-      "url": "http://10.61.5.14:8000"
-    },
-    {
-      "status": "ready",
-      "error": null,
-      "host": "c36f-i01-5-gpu149",
-      "ep": 8,
-      "ready_ranks": 8,
-      "load_s": 1288.05,
-      "max_num_seqs_per_gpu": 384,
-      "node_capacity": 3072,
-      "in_flight_total": 952,
-      "in_flight_per_rank": [
-        119,
-        119,
-        120,
-        119,
-        119,
-        118,
-        119,
-        119
-      ],
-      "completed": 28269,
-      "out_tokens_total": 239325562,
-      "rolling_30s_node_tps": 81767.4,
-      "rolling_30s_gpu_tps": 10220.9,
-      "accept_pct": 76.46,
-      "router_healthy": true,
-      "router_load": 945,
-      "url": "http://10.61.5.15:8000"
-    },
-    {
-      "status": "ready",
-      "error": null,
-      "host": "c36f-i01-6-gpu150",
-      "ep": 8,
-      "ready_ranks": 8,
-      "load_s": 1293.98,
-      "max_num_seqs_per_gpu": 384,
-      "node_capacity": 3072,
-      "in_flight_total": 953,
-      "in_flight_per_rank": [
-        119,
-        120,
-        118,
-        119,
-        120,
-        119,
-        119,
-        119
-      ],
-      "completed": 27226,
-      "out_tokens_total": 230387995,
-      "rolling_30s_node_tps": 76092.3,
-      "rolling_30s_gpu_tps": 9511.5,
-      "accept_pct": 77.85,
-      "router_healthy": true,
-      "router_load": 944,
-      "url": "http://10.61.5.16:8000"
-    },
-    {
-      "status": "ready",
-      "error": null,
-      "host": "c36f-i04-2-gpu164",
-      "ep": 8,
-      "ready_ranks": 8,
-      "load_s": 1220.33,
-      "max_num_seqs_per_gpu": 384,
-      "node_capacity": 3072,
-      "in_flight_total": 957,
-      "in_flight_per_rank": [
-        118,
-        120,
-        120,
-        119,
-        121,
-        121,
-        119,
-        119
-      ],
-      "completed": 28298,
-      "out_tokens_total": 239264502,
-      "rolling_30s_node_tps": 80473.1,
-      "rolling_30s_gpu_tps": 10059.1,
-      "accept_pct": 77.08,
-      "router_healthy": true,
-      "router_load": 946,
-      "url": "http://10.61.5.42:8000"
-    },
-    {
-      "status": "ready",
-      "error": null,
-      "host": "c36f-i07-1-gpu181",
-      "ep": 8,
-      "ready_ranks": 8,
-      "load_s": 337.36,
-      "max_num_seqs_per_gpu": 384,
-      "node_capacity": 3072,
-      "in_flight_total": 955,
-      "in_flight_per_rank": [
-        120,
-        120,
-        119,
-        119,
-        120,
-        119,
-        119,
-        119
-      ],
-      "completed": 42063,
-      "out_tokens_total": 347665993,
-      "rolling_30s_node_tps": 68352.0,
-      "rolling_30s_gpu_tps": 8544.0,
-      "accept_pct": 78.95,
-      "router_healthy": true,
-      "router_load": 945,
-      "url": "http://10.61.5.71:8000"
-    },
-    {
-      "status": "ready",
-      "error": null,
-      "host": "c36f-i07-2-gpu182",
-      "ep": 8,
-      "ready_ranks": 8,
-      "load_s": 1220.62,
-      "max_num_seqs_per_gpu": 384,
-      "node_capacity": 3072,
-      "in_flight_total": 959,
-      "in_flight_per_rank": [
-        121,
-        121,
-        118,
-        121,
-        121,
-        119,
-        119,
-        119
-      ],
-      "completed": 27421,
-      "out_tokens_total": 232127491,
-      "rolling_30s_node_tps": 72411.7,
-      "rolling_30s_gpu_tps": 9051.5,
-      "accept_pct": 79.08,
-      "router_healthy": true,
-      "router_load": 944,
-      "url": "http://10.61.5.72:8000"
-    },
-    {
-      "status": "ready",
-      "error": null,
-      "host": "c36f-i07-3-gpu183",
-      "ep": 8,
-      "ready_ranks": 8,
-      "load_s": 353.5,
-      "max_num_seqs_per_gpu": 384,
-      "node_capacity": 3072,
-      "in_flight_total": 953,
-      "in_flight_per_rank": [
-        119,
-        118,
-        120,
-        119,
-        119,
-        118,
-        119,
-        121
-      ],
-      "completed": 41954,
-      "out_tokens_total": 349998449,
-      "rolling_30s_node_tps": 77641.8,
-      "rolling_30s_gpu_tps": 9705.2,
-      "accept_pct": 77.9,
-      "router_healthy": true,
-      "router_load": 945,
-      "url": "http://10.61.5.73:8000"
-    }
-  ],
+  "nodes_detail": [],
   "datasets": [
     {
       "priority": 1,
       "name": "mid_stem_en_scode_qa_dsv4.1_flash_1017_v3_v4_high_from_0731_high",
       "mode": "1-turn",
-      "done_shards": 0,
+      "done_shards": 9,
       "total_shards": 9,
       "target_rows": 78394,
-      "total_rows": 76004,
-      "avg_out": 11289,
-      "p50_out": 9651,
-      "p90_out": 23899,
-      "accept_pct": 79.1,
+      "total_rows": 78394,
+      "avg_out": 14064,
+      "p50_out": 10771,
+      "p90_out": 30489,
+      "accept_pct": 76.9,
       "trunc_pct": 0.0,
       "empty_pct": 0.0
     },
@@ -1398,44 +63,44 @@
       "priority": 2,
       "name": "mid_stem_en_scode_qa_dsv4.1_flash_1017_v4_high_from_0731_high",
       "mode": "1-turn",
-      "done_shards": 0,
+      "done_shards": 7,
       "total_shards": 7,
       "target_rows": 57832,
-      "total_rows": 55971,
-      "avg_out": 10506,
-      "p50_out": 8843,
-      "p90_out": 21788,
-      "accept_pct": 78.9,
-      "trunc_pct": 0.0,
-      "empty_pct": 0.0
+      "total_rows": 57832,
+      "avg_out": 13524,
+      "p50_out": 9985,
+      "p90_out": 31091,
+      "accept_pct": 76.2,
+      "trunc_pct": 0.01,
+      "empty_pct": 0.01
     },
     {
       "priority": 3,
       "name": "mid_stem_en_scode_qa_dsv4.1_flash_1017_v3_high_from_0731_max",
       "mode": "1-turn",
-      "done_shards": 0,
+      "done_shards": 4,
       "total_shards": 4,
       "target_rows": 28949,
-      "total_rows": 28528,
-      "avg_out": 14708,
-      "p50_out": 25089,
-      "p90_out": 38769,
-      "accept_pct": 79.6,
-      "trunc_pct": 0.0,
-      "empty_pct": 0.0
+      "total_rows": 28949,
+      "avg_out": 17821,
+      "p50_out": 31646,
+      "p90_out": 66907,
+      "accept_pct": 77.8,
+      "trunc_pct": 0.06,
+      "empty_pct": 0.06
     },
     {
       "priority": 4,
       "name": "mid_stem_en_scode_qgen_dsv4.1_flash_1017_v3_v4_high_from_0731_high",
       "mode": "3-turn",
-      "done_shards": 57,
+      "done_shards": 58,
       "total_shards": 58,
       "target_rows": 79334,
-      "total_rows": 79333,
-      "avg_out": 0,
-      "p50_out": 0,
-      "p90_out": 0,
-      "accept_pct": 0.0,
+      "total_rows": 79334,
+      "avg_out": 65647,
+      "p50_out": 65647,
+      "p90_out": 65647,
+      "accept_pct": 78.1,
       "trunc_pct": 0.0,
       "empty_pct": 0.0
     },
@@ -1473,14 +138,14 @@
       "priority": 7,
       "name": "mid_stem_en_reasoning_qa_dsv4.1_flash_1017_v1_high_from_0731_high",
       "mode": "1-turn",
-      "done_shards": 0,
+      "done_shards": 3,
       "total_shards": 3,
       "target_rows": 34544,
-      "total_rows": 31976,
-      "avg_out": 7611,
-      "p50_out": 6351,
-      "p90_out": 15872,
-      "accept_pct": 78.5,
+      "total_rows": 34544,
+      "avg_out": 9770,
+      "p50_out": 7084,
+      "p90_out": 21599,
+      "accept_pct": 76.4,
       "trunc_pct": 0.0,
       "empty_pct": 0.01
     },
@@ -1488,14 +153,14 @@
       "priority": 8,
       "name": "mid_stem_en_reasoning_qa_dsv4.1_flash_1017_v1_high_from_0731_max",
       "mode": "1-turn",
-      "done_shards": 0,
+      "done_shards": 2,
       "total_shards": 2,
       "target_rows": 14672,
-      "total_rows": 14554,
-      "avg_out": 10240,
-      "p50_out": 8800,
-      "p90_out": 23694,
-      "accept_pct": 78.9,
+      "total_rows": 14672,
+      "avg_out": 11936,
+      "p50_out": 9455,
+      "p90_out": 29335,
+      "accept_pct": 77.5,
       "trunc_pct": 0.0,
       "empty_pct": 0.0
     },
@@ -1503,14 +168,14 @@
       "priority": 9,
       "name": "mid_stem_ko_reasoning_qa_dsv4.1_flash_1017_v1_high_from_0731_high",
       "mode": "1-turn",
-      "done_shards": 0,
+      "done_shards": 2,
       "total_shards": 2,
       "target_rows": 19616,
-      "total_rows": 18297,
-      "avg_out": 8552,
-      "p50_out": 10191,
-      "p90_out": 25777,
-      "accept_pct": 78.4,
+      "total_rows": 19616,
+      "avg_out": 10833,
+      "p50_out": 10540,
+      "p90_out": 28830,
+      "accept_pct": 75.9,
       "trunc_pct": 0.0,
       "empty_pct": 0.0
     },
@@ -1518,29 +183,29 @@
       "priority": 10,
       "name": "mid_stem_en_olympiad_qa_dsv4.1_flash_1017_v1_high_from_0731_high",
       "mode": "1-turn",
-      "done_shards": 0,
+      "done_shards": 2,
       "total_shards": 2,
       "target_rows": 22599,
-      "total_rows": 22360,
-      "avg_out": 6841,
-      "p50_out": 5131,
-      "p90_out": 16370,
-      "accept_pct": 78.0,
-      "trunc_pct": 0.0,
-      "empty_pct": 0.0
+      "total_rows": 22599,
+      "avg_out": 8015,
+      "p50_out": 5301,
+      "p90_out": 17606,
+      "accept_pct": 76.4,
+      "trunc_pct": 0.02,
+      "empty_pct": 0.04
     },
     {
       "priority": 11,
       "name": "mid_stem_en_olympiad_qa_dsv4.1_flash_1017_v1_high_from_0731_max",
       "mode": "1-turn",
-      "done_shards": 0,
+      "done_shards": 1,
       "total_shards": 1,
       "target_rows": 6897,
-      "total_rows": 6888,
-      "avg_out": 10081,
-      "p50_out": 6931,
-      "p90_out": 24040,
-      "accept_pct": 77.6,
+      "total_rows": 6897,
+      "avg_out": 12910,
+      "p50_out": 7437,
+      "p90_out": 30689,
+      "accept_pct": 73.6,
       "trunc_pct": 0.0,
       "empty_pct": 0.0
     },
@@ -1548,14 +213,14 @@
       "priority": 12,
       "name": "mid_stem_ko_olympiad_qa_dsv4.1_flash_1017_v1_high_from_0731_high",
       "mode": "1-turn",
-      "done_shards": 0,
+      "done_shards": 2,
       "total_shards": 2,
       "target_rows": 23652,
-      "total_rows": 22125,
-      "avg_out": 5550,
-      "p50_out": 4202,
-      "p90_out": 11777,
-      "accept_pct": 77.8,
+      "total_rows": 23652,
+      "avg_out": 7422,
+      "p50_out": 4839,
+      "p90_out": 16169,
+      "accept_pct": 74.9,
       "trunc_pct": 0.0,
       "empty_pct": 0.0
     },
@@ -1563,14 +228,14 @@
       "priority": 13,
       "name": "mid_nonstem_ko_kdata_qa_dsv4.1_flash_1017_v1_high_from_0731_high",
       "mode": "1-turn",
-      "done_shards": 0,
+      "done_shards": 7,
       "total_shards": 7,
       "target_rows": 154950,
-      "total_rows": 87114,
-      "avg_out": 3910,
-      "p50_out": 2867,
-      "p90_out": 9190,
-      "accept_pct": 75.3,
+      "total_rows": 154950,
+      "avg_out": 5153,
+      "p50_out": 3438,
+      "p90_out": 11833,
+      "accept_pct": 66.1,
       "trunc_pct": 0.0,
       "empty_pct": 0.0
     },
@@ -1578,29 +243,29 @@
       "priority": 14,
       "name": "mid_code_en_scicode_fileqa_qa_dsv4.1_flash_1017_v1_high_from_0731_max",
       "mode": "1-turn",
-      "done_shards": 0,
+      "done_shards": 12,
       "total_shards": 12,
       "target_rows": 121536,
-      "total_rows": 114361,
-      "avg_out": 8589,
-      "p50_out": 6582,
-      "p90_out": 19415,
-      "accept_pct": 79.1,
-      "trunc_pct": 0.0,
-      "empty_pct": 0.0
+      "total_rows": 121536,
+      "avg_out": 10662,
+      "p50_out": 7893,
+      "p90_out": 24532,
+      "accept_pct": 77.8,
+      "trunc_pct": 0.01,
+      "empty_pct": 0.01
     },
     {
       "priority": 15,
       "name": "mid_code_ko_scicode_fileqa_qa_dsv4.1_flash_1017_v1_high_from_0731_max",
       "mode": "1-turn",
-      "done_shards": 0,
+      "done_shards": 5,
       "total_shards": 5,
       "target_rows": 50109,
-      "total_rows": 46064,
-      "avg_out": 8426,
-      "p50_out": 7525,
-      "p90_out": 19771,
-      "accept_pct": 79.5,
+      "total_rows": 50109,
+      "avg_out": 10383,
+      "p50_out": 8186,
+      "p90_out": 23760,
+      "accept_pct": 77.8,
       "trunc_pct": 0.0,
       "empty_pct": 0.01
     },
@@ -1608,790 +273,34 @@
       "priority": 16,
       "name": "mid_code_en_midgap_dsv4.1_flash_1017_high_from_0731_max",
       "mode": "1-turn",
-      "done_shards": 0,
+      "done_shards": 9,
       "total_shards": 9,
       "target_rows": 33095,
-      "total_rows": 32598,
-      "avg_out": 34079,
-      "p50_out": 35053,
-      "p90_out": 53621,
-      "accept_pct": 82.8,
-      "trunc_pct": 0.0,
-      "empty_pct": 0.48
+      "total_rows": 33097,
+      "avg_out": 59945,
+      "p50_out": 72501,
+      "p90_out": 94311,
+      "accept_pct": 72.8,
+      "trunc_pct": 0.86,
+      "empty_pct": 0.86
     },
     {
       "priority": 17,
       "name": "mid_code_en_nl2sql_qa_dsv4.1_flash_1017_v1_high_from_0731_max",
       "mode": "1-turn",
-      "done_shards": 0,
+      "done_shards": 11,
       "total_shards": 11,
       "target_rows": 250536,
-      "total_rows": 183670,
-      "avg_out": 1070,
-      "p50_out": 691,
-      "p90_out": 2599,
-      "accept_pct": 80.7,
+      "total_rows": 250536,
+      "avg_out": 1166,
+      "p50_out": 728,
+      "p90_out": 2801,
+      "accept_pct": 78.1,
       "trunc_pct": 0.0,
       "empty_pct": 0.0
     }
   ],
   "history": [
-    {
-      "t": "14:07:15",
-      "win60": 583416,
-      "srv30": 556082,
-      "nodes": 11,
-      "rows": 37021
-    },
-    {
-      "t": "14:07:21",
-      "win60": 580944,
-      "srv30": 565653,
-      "nodes": 11,
-      "rows": 37439
-    },
-    {
-      "t": "14:07:26",
-      "win60": 585989,
-      "srv30": 593204,
-      "nodes": 11,
-      "rows": 37887
-    },
-    {
-      "t": "14:07:31",
-      "win60": 589936,
-      "srv30": 590347,
-      "nodes": 11,
-      "rows": 38317
-    },
-    {
-      "t": "14:07:37",
-      "win60": 584157,
-      "srv30": 593936,
-      "nodes": 11,
-      "rows": 38739
-    },
-    {
-      "t": "14:07:42",
-      "win60": 589587,
-      "srv30": 603192,
-      "nodes": 11,
-      "rows": 39207
-    },
-    {
-      "t": "14:07:47",
-      "win60": 581487,
-      "srv30": 606240,
-      "nodes": 11,
-      "rows": 39612
-    },
-    {
-      "t": "14:07:52",
-      "win60": 583075,
-      "srv30": 590896,
-      "nodes": 11,
-      "rows": 40074
-    },
-    {
-      "t": "14:07:58",
-      "win60": 596804,
-      "srv30": 604898,
-      "nodes": 11,
-      "rows": 40755
-    },
-    {
-      "t": "14:08:03",
-      "win60": 597688,
-      "srv30": 594225,
-      "nodes": 11,
-      "rows": 40981
-    },
-    {
-      "t": "14:08:08",
-      "win60": 595960,
-      "srv30": 601426,
-      "nodes": 11,
-      "rows": 41813
-    },
-    {
-      "t": "14:08:13",
-      "win60": 595960,
-      "srv30": 596140,
-      "nodes": 11,
-      "rows": 41813
-    },
-    {
-      "t": "14:08:18",
-      "win60": 600937,
-      "srv30": 604020,
-      "nodes": 11,
-      "rows": 42675
-    },
-    {
-      "t": "14:08:24",
-      "win60": 600937,
-      "srv30": 622354,
-      "nodes": 11,
-      "rows": 42675
-    },
-    {
-      "t": "14:08:29",
-      "win60": 609922,
-      "srv30": 623961,
-      "nodes": 11,
-      "rows": 43606
-    },
-    {
-      "t": "14:08:34",
-      "win60": 613070,
-      "srv30": 629283,
-      "nodes": 11,
-      "rows": 43816
-    },
-    {
-      "t": "14:08:40",
-      "win60": 611814,
-      "srv30": 640966,
-      "nodes": 11,
-      "rows": 44476
-    },
-    {
-      "t": "14:08:45",
-      "win60": 617243,
-      "srv30": 650777,
-      "nodes": 11,
-      "rows": 44730
-    },
-    {
-      "t": "14:08:50",
-      "win60": 624494,
-      "srv30": 636924,
-      "nodes": 11,
-      "rows": 45426
-    },
-    {
-      "t": "14:08:56",
-      "win60": 626509,
-      "srv30": 641965,
-      "nodes": 11,
-      "rows": 45862
-    },
-    {
-      "t": "14:09:01",
-      "win60": 631193,
-      "srv30": 638090,
-      "nodes": 11,
-      "rows": 46316
-    },
-    {
-      "t": "14:09:06",
-      "win60": 638141,
-      "srv30": 638658,
-      "nodes": 11,
-      "rows": 46787
-    },
-    {
-      "t": "14:09:12",
-      "win60": 637414,
-      "srv30": 653632,
-      "nodes": 11,
-      "rows": 47225
-    },
-    {
-      "t": "14:09:17",
-      "win60": 643976,
-      "srv30": 651481,
-      "nodes": 11,
-      "rows": 47710
-    },
-    {
-      "t": "14:09:22",
-      "win60": 650256,
-      "srv30": 638285,
-      "nodes": 11,
-      "rows": 48181
-    },
-    {
-      "t": "14:09:28",
-      "win60": 644908,
-      "srv30": 637875,
-      "nodes": 11,
-      "rows": 48868
-    },
-    {
-      "t": "14:09:33",
-      "win60": 641930,
-      "srv30": 645344,
-      "nodes": 11,
-      "rows": 49068
-    },
-    {
-      "t": "14:09:38",
-      "win60": 637529,
-      "srv30": 639968,
-      "nodes": 11,
-      "rows": 49720
-    },
-    {
-      "t": "14:09:43",
-      "win60": 640682,
-      "srv30": 632855,
-      "nodes": 11,
-      "rows": 49945
-    },
-    {
-      "t": "14:09:49",
-      "win60": 644983,
-      "srv30": 646468,
-      "nodes": 11,
-      "rows": 50869
-    },
-    {
-      "t": "14:09:54",
-      "win60": 644983,
-      "srv30": 647523,
-      "nodes": 11,
-      "rows": 50869
-    },
-    {
-      "t": "14:10:00",
-      "win60": 651081,
-      "srv30": 659174,
-      "nodes": 11,
-      "rows": 51856
-    },
-    {
-      "t": "14:10:05",
-      "win60": 650884,
-      "srv30": 662680,
-      "nodes": 11,
-      "rows": 52069
-    },
-    {
-      "t": "14:10:10",
-      "win60": 648761,
-      "srv30": 671215,
-      "nodes": 11,
-      "rows": 52720
-    },
-    {
-      "t": "14:10:15",
-      "win60": 646889,
-      "srv30": 640442,
-      "nodes": 11,
-      "rows": 52935
-    },
-    {
-      "t": "14:10:21",
-      "win60": 642466,
-      "srv30": 628704,
-      "nodes": 11,
-      "rows": 53607
-    },
-    {
-      "t": "14:10:26",
-      "win60": 641511,
-      "srv30": 607732,
-      "nodes": 11,
-      "rows": 53837
-    },
-    {
-      "t": "14:10:32",
-      "win60": 639285,
-      "srv30": 630127,
-      "nodes": 11,
-      "rows": 54484
-    },
-    {
-      "t": "14:10:37",
-      "win60": 648902,
-      "srv30": 634413,
-      "nodes": 11,
-      "rows": 54953
-    },
-    {
-      "t": "14:10:42",
-      "win60": 644678,
-      "srv30": 615429,
-      "nodes": 11,
-      "rows": 55389
-    },
-    {
-      "t": "14:10:48",
-      "win60": 634172,
-      "srv30": 621623,
-      "nodes": 11,
-      "rows": 56034
-    },
-    {
-      "t": "14:10:53",
-      "win60": 632508,
-      "srv30": 625317,
-      "nodes": 11,
-      "rows": 56261
-    },
-    {
-      "t": "14:10:58",
-      "win60": 624313,
-      "srv30": 624820,
-      "nodes": 11,
-      "rows": 56900
-    },
-    {
-      "t": "14:11:04",
-      "win60": 625549,
-      "srv30": 635256,
-      "nodes": 11,
-      "rows": 57103
-    },
-    {
-      "t": "14:11:09",
-      "win60": 633027,
-      "srv30": 623328,
-      "nodes": 11,
-      "rows": 58021
-    },
-    {
-      "t": "14:11:14",
-      "win60": 633027,
-      "srv30": 643466,
-      "nodes": 11,
-      "rows": 58021
-    },
-    {
-      "t": "14:11:20",
-      "win60": 630613,
-      "srv30": 651272,
-      "nodes": 11,
-      "rows": 58915
-    },
-    {
-      "t": "14:11:25",
-      "win60": 632405,
-      "srv30": 649337,
-      "nodes": 11,
-      "rows": 59150
-    },
-    {
-      "t": "14:11:30",
-      "win60": 643425,
-      "srv30": 664301,
-      "nodes": 11,
-      "rows": 59834
-    },
-    {
-      "t": "14:11:36",
-      "win60": 637921,
-      "srv30": 653836,
-      "nodes": 11,
-      "rows": 60275
-    },
-    {
-      "t": "14:11:41",
-      "win60": 647727,
-      "srv30": 665763,
-      "nodes": 11,
-      "rows": 60756
-    },
-    {
-      "t": "14:11:46",
-      "win60": 656915,
-      "srv30": 681582,
-      "nodes": 11,
-      "rows": 61238
-    },
-    {
-      "t": "14:11:52",
-      "win60": 658090,
-      "srv30": 665392,
-      "nodes": 11,
-      "rows": 61685
-    },
-    {
-      "t": "14:11:57",
-      "win60": 657152,
-      "srv30": 668066,
-      "nodes": 11,
-      "rows": 62116
-    },
-    {
-      "t": "14:12:02",
-      "win60": 656660,
-      "srv30": 660748,
-      "nodes": 11,
-      "rows": 62544
-    },
-    {
-      "t": "14:12:08",
-      "win60": 650082,
-      "srv30": 638484,
-      "nodes": 11,
-      "rows": 63395
-    },
-    {
-      "t": "14:12:13",
-      "win60": 650082,
-      "srv30": 654430,
-      "nodes": 11,
-      "rows": 63395
-    },
-    {
-      "t": "14:12:18",
-      "win60": 664910,
-      "srv30": 659790,
-      "nodes": 11,
-      "rows": 64361
-    },
-    {
-      "t": "14:12:24",
-      "win60": 664910,
-      "srv30": 664297,
-      "nodes": 11,
-      "rows": 64361
-    },
-    {
-      "t": "14:12:30",
-      "win60": 660726,
-      "srv30": 662571,
-      "nodes": 11,
-      "rows": 65227
-    },
-    {
-      "t": "14:12:35",
-      "win60": 660726,
-      "srv30": 685050,
-      "nodes": 11,
-      "rows": 65227
-    },
-    {
-      "t": "14:12:41",
-      "win60": 661924,
-      "srv30": 663862,
-      "nodes": 11,
-      "rows": 66172
-    },
-    {
-      "t": "14:12:46",
-      "win60": 659063,
-      "srv30": 655200,
-      "nodes": 11,
-      "rows": 66370
-    },
-    {
-      "t": "14:12:51",
-      "win60": 653850,
-      "srv30": 656146,
-      "nodes": 11,
-      "rows": 67002
-    },
-    {
-      "t": "14:12:57",
-      "win60": 653491,
-      "srv30": 657727,
-      "nodes": 11,
-      "rows": 67451
-    },
-    {
-      "t": "14:13:02",
-      "win60": 657891,
-      "srv30": 646451,
-      "nodes": 11,
-      "rows": 67920
-    },
-    {
-      "t": "14:13:07",
-      "win60": 660806,
-      "srv30": 644546,
-      "nodes": 11,
-      "rows": 68379
-    },
-    {
-      "t": "14:13:14",
-      "win60": 659571,
-      "srv30": 646713,
-      "nodes": 11,
-      "rows": 68802
-    },
-    {
-      "t": "14:13:19",
-      "win60": 650514,
-      "srv30": 650788,
-      "nodes": 11,
-      "rows": 69708
-    },
-    {
-      "t": "14:13:24",
-      "win60": 650514,
-      "srv30": 644753,
-      "nodes": 11,
-      "rows": 69708
-    },
-    {
-      "t": "14:13:30",
-      "win60": 649282,
-      "srv30": 653664,
-      "nodes": 11,
-      "rows": 70564
-    },
-    {
-      "t": "14:13:35",
-      "win60": 652179,
-      "srv30": 657385,
-      "nodes": 11,
-      "rows": 70828
-    },
-    {
-      "t": "14:13:40",
-      "win60": 650390,
-      "srv30": 659779,
-      "nodes": 11,
-      "rows": 71478
-    },
-    {
-      "t": "14:13:46",
-      "win60": 648317,
-      "srv30": 667919,
-      "nodes": 11,
-      "rows": 71885
-    },
-    {
-      "t": "14:13:51",
-      "win60": 656650,
-      "srv30": 647473,
-      "nodes": 11,
-      "rows": 72373
-    },
-    {
-      "t": "14:13:56",
-      "win60": 652078,
-      "srv30": 641485,
-      "nodes": 11,
-      "rows": 72770
-    },
-    {
-      "t": "14:14:03",
-      "win60": 648219,
-      "srv30": 627959,
-      "nodes": 11,
-      "rows": 73230
-    },
-    {
-      "t": "14:14:08",
-      "win60": 648980,
-      "srv30": 649730,
-      "nodes": 11,
-      "rows": 73929
-    },
-    {
-      "t": "14:14:13",
-      "win60": 648625,
-      "srv30": 634756,
-      "nodes": 11,
-      "rows": 74165
-    },
-    {
-      "t": "14:14:19",
-      "win60": 648648,
-      "srv30": 631825,
-      "nodes": 11,
-      "rows": 75043
-    },
-    {
-      "t": "14:14:24",
-      "win60": 648648,
-      "srv30": 637753,
-      "nodes": 11,
-      "rows": 75043
-    },
-    {
-      "t": "14:14:29",
-      "win60": 646533,
-      "srv30": 650540,
-      "nodes": 11,
-      "rows": 75914
-    },
-    {
-      "t": "14:14:36",
-      "win60": 644331,
-      "srv30": 648226,
-      "nodes": 11,
-      "rows": 76146
-    },
-    {
-      "t": "14:14:41",
-      "win60": 639992,
-      "srv30": 642194,
-      "nodes": 11,
-      "rows": 76806
-    },
-    {
-      "t": "14:14:46",
-      "win60": 646839,
-      "srv30": 651064,
-      "nodes": 11,
-      "rows": 77038
-    },
-    {
-      "t": "14:14:53",
-      "win60": 649556,
-      "srv30": 664017,
-      "nodes": 11,
-      "rows": 77705
-    },
-    {
-      "t": "14:14:58",
-      "win60": 648563,
-      "srv30": 668550,
-      "nodes": 11,
-      "rows": 78102
-    },
-    {
-      "t": "14:15:03",
-      "win60": 656121,
-      "srv30": 677190,
-      "nodes": 11,
-      "rows": 78566
-    },
-    {
-      "t": "14:15:09",
-      "win60": 665211,
-      "srv30": 670195,
-      "nodes": 11,
-      "rows": 79456
-    },
-    {
-      "t": "14:15:14",
-      "win60": 665211,
-      "srv30": 671055,
-      "nodes": 11,
-      "rows": 79456
-    },
-    {
-      "t": "14:15:19",
-      "win60": 661262,
-      "srv30": 662147,
-      "nodes": 11,
-      "rows": 80322
-    },
-    {
-      "t": "14:15:26",
-      "win60": 662877,
-      "srv30": 663066,
-      "nodes": 11,
-      "rows": 80548
-    },
-    {
-      "t": "14:15:31",
-      "win60": 662304,
-      "srv30": 646325,
-      "nodes": 11,
-      "rows": 81166
-    },
-    {
-      "t": "14:15:36",
-      "win60": 663855,
-      "srv30": 653225,
-      "nodes": 11,
-      "rows": 81412
-    },
-    {
-      "t": "14:15:42",
-      "win60": 669879,
-      "srv30": 648320,
-      "nodes": 11,
-      "rows": 82143
-    },
-    {
-      "t": "14:15:48",
-      "win60": 661502,
-      "srv30": 649101,
-      "nodes": 11,
-      "rows": 82580
-    },
-    {
-      "t": "14:15:53",
-      "win60": 657846,
-      "srv30": 652435,
-      "nodes": 11,
-      "rows": 83020
-    },
-    {
-      "t": "14:15:59",
-      "win60": 660970,
-      "srv30": 656454,
-      "nodes": 11,
-      "rows": 83938
-    },
-    {
-      "t": "14:16:04",
-      "win60": 660970,
-      "srv30": 641057,
-      "nodes": 11,
-      "rows": 83938
-    },
-    {
-      "t": "14:16:09",
-      "win60": 646894,
-      "srv30": 637213,
-      "nodes": 11,
-      "rows": 84821
-    },
-    {
-      "t": "14:16:16",
-      "win60": 646225,
-      "srv30": 658211,
-      "nodes": 11,
-      "rows": 85040
-    },
-    {
-      "t": "14:16:21",
-      "win60": 653357,
-      "srv30": 648430,
-      "nodes": 11,
-      "rows": 85690
-    },
-    {
-      "t": "14:16:26",
-      "win60": 652377,
-      "srv30": 643512,
-      "nodes": 11,
-      "rows": 85915
-    },
-    {
-      "t": "14:16:33",
-      "win60": 656651,
-      "srv30": 663138,
-      "nodes": 11,
-      "rows": 86585
-    },
-    {
-      "t": "14:16:38",
-      "win60": 647263,
-      "srv30": 662338,
-      "nodes": 11,
-      "rows": 87245
-    },
-    {
-      "t": "14:16:43",
-      "win60": 651560,
-      "srv30": 646788,
-      "nodes": 11,
-      "rows": 87464
-    },
-    {
-      "t": "14:16:50",
-      "win60": 651040,
-      "srv30": 670354,
-      "nodes": 11,
-      "rows": 88294
-    },
-    {
-      "t": "14:16:55",
-      "win60": 651040,
-      "srv30": 679868,
-      "nodes": 11,
-      "rows": 88294
-    },
     {
       "t": "14:17:00",
       "win60": 661899,
@@ -6675,6 +4584,762 @@
       "srv30": 3700494,
       "nodes": 46,
       "rows": 903260
+    },
+    {
+      "t": "15:31:39",
+      "win60": 3546315,
+      "srv30": 3701115,
+      "nodes": 46,
+      "rows": 923620
+    },
+    {
+      "t": "15:31:44",
+      "win60": 3580687,
+      "srv30": 3731671,
+      "nodes": 46,
+      "rows": 923620
+    },
+    {
+      "t": "15:31:49",
+      "win60": 3580687,
+      "srv30": 3750176,
+      "nodes": 46,
+      "rows": 923620
+    },
+    {
+      "t": "15:32:03",
+      "win60": 3609483,
+      "srv30": 3685316,
+      "nodes": 46,
+      "rows": 942600
+    },
+    {
+      "t": "15:32:08",
+      "win60": 3621102,
+      "srv30": 3726321,
+      "nodes": 46,
+      "rows": 942600
+    },
+    {
+      "t": "15:32:13",
+      "win60": 3643925,
+      "srv30": 3800440,
+      "nodes": 46,
+      "rows": 942600
+    },
+    {
+      "t": "15:32:26",
+      "win60": 3645418,
+      "srv30": 3739706,
+      "nodes": 46,
+      "rows": 959518
+    },
+    {
+      "t": "15:32:31",
+      "win60": 3645418,
+      "srv30": 3744475,
+      "nodes": 46,
+      "rows": 959518
+    },
+    {
+      "t": "15:32:36",
+      "win60": 3609637,
+      "srv30": 3694651,
+      "nodes": 46,
+      "rows": 959518
+    },
+    {
+      "t": "15:32:50",
+      "win60": 3598848,
+      "srv30": 3550192,
+      "nodes": 46,
+      "rows": 972206
+    },
+    {
+      "t": "15:32:55",
+      "win60": 3566590,
+      "srv30": 3528198,
+      "nodes": 46,
+      "rows": 972206
+    },
+    {
+      "t": "15:33:00",
+      "win60": 3566590,
+      "srv30": 3467514,
+      "nodes": 46,
+      "rows": 972206
+    },
+    {
+      "t": "15:33:13",
+      "win60": 3387845,
+      "srv30": 3378933,
+      "nodes": 46,
+      "rows": 987168
+    },
+    {
+      "t": "15:33:18",
+      "win60": 3398794,
+      "srv30": 3379546,
+      "nodes": 46,
+      "rows": 987168
+    },
+    {
+      "t": "15:33:23",
+      "win60": 3346454,
+      "srv30": 3318615,
+      "nodes": 46,
+      "rows": 987168
+    },
+    {
+      "t": "15:33:37",
+      "win60": 3260255,
+      "srv30": 3243274,
+      "nodes": 46,
+      "rows": 999622
+    },
+    {
+      "t": "15:33:42",
+      "win60": 3215188,
+      "srv30": 3193274,
+      "nodes": 46,
+      "rows": 999622
+    },
+    {
+      "t": "15:33:47",
+      "win60": 3202984,
+      "srv30": 3132055,
+      "nodes": 46,
+      "rows": 999622
+    },
+    {
+      "t": "15:34:01",
+      "win60": 3124980,
+      "srv30": 3022197,
+      "nodes": 46,
+      "rows": 1011849
+    },
+    {
+      "t": "15:34:06",
+      "win60": 3069094,
+      "srv30": 3023190,
+      "nodes": 46,
+      "rows": 1011849
+    },
+    {
+      "t": "15:34:11",
+      "win60": 3069094,
+      "srv30": 3013669,
+      "nodes": 46,
+      "rows": 1011849
+    },
+    {
+      "t": "15:34:25",
+      "win60": 2996353,
+      "srv30": 3049308,
+      "nodes": 46,
+      "rows": 1023049
+    },
+    {
+      "t": "15:34:30",
+      "win60": 2996353,
+      "srv30": 3055017,
+      "nodes": 46,
+      "rows": 1023049
+    },
+    {
+      "t": "15:34:35",
+      "win60": 2945740,
+      "srv30": 2983276,
+      "nodes": 46,
+      "rows": 1023049
+    },
+    {
+      "t": "15:34:49",
+      "win60": 2871452,
+      "srv30": 2783521,
+      "nodes": 46,
+      "rows": 1031841
+    },
+    {
+      "t": "15:34:54",
+      "win60": 2815173,
+      "srv30": 2734834,
+      "nodes": 46,
+      "rows": 1031841
+    },
+    {
+      "t": "15:34:59",
+      "win60": 2815173,
+      "srv30": 2690260,
+      "nodes": 46,
+      "rows": 1031841
+    },
+    {
+      "t": "15:35:13",
+      "win60": 2704863,
+      "srv30": 2564786,
+      "nodes": 46,
+      "rows": 1039958
+    },
+    {
+      "t": "15:35:18",
+      "win60": 2633586,
+      "srv30": 2504210,
+      "nodes": 46,
+      "rows": 1039958
+    },
+    {
+      "t": "15:35:23",
+      "win60": 2587336,
+      "srv30": 2449788,
+      "nodes": 46,
+      "rows": 1039958
+    },
+    {
+      "t": "15:35:37",
+      "win60": 2506797,
+      "srv30": 2562312,
+      "nodes": 46,
+      "rows": 1048517
+    },
+    {
+      "t": "15:35:42",
+      "win60": 2506797,
+      "srv30": 2605648,
+      "nodes": 46,
+      "rows": 1048517
+    },
+    {
+      "t": "15:35:47",
+      "win60": 2509407,
+      "srv30": 2596940,
+      "nodes": 46,
+      "rows": 1048517
+    },
+    {
+      "t": "15:36:00",
+      "win60": 2450519,
+      "srv30": 2494280,
+      "nodes": 46,
+      "rows": 1053053
+    },
+    {
+      "t": "15:36:05",
+      "win60": 2403806,
+      "srv30": 2383241,
+      "nodes": 46,
+      "rows": 1053053
+    },
+    {
+      "t": "15:36:10",
+      "win60": 2403806,
+      "srv30": 2241252,
+      "nodes": 46,
+      "rows": 1053053
+    },
+    {
+      "t": "15:36:24",
+      "win60": 2224812,
+      "srv30": 1988591,
+      "nodes": 46,
+      "rows": 1055765
+    },
+    {
+      "t": "15:36:29",
+      "win60": 2224812,
+      "srv30": 1887319,
+      "nodes": 46,
+      "rows": 1055765
+    },
+    {
+      "t": "15:36:34",
+      "win60": 2075193,
+      "srv30": 1831107,
+      "nodes": 46,
+      "rows": 1055765
+    },
+    {
+      "t": "15:36:48",
+      "win60": 1894297,
+      "srv30": 1671490,
+      "nodes": 46,
+      "rows": 1057498
+    },
+    {
+      "t": "15:36:53",
+      "win60": 1886226,
+      "srv30": 1552524,
+      "nodes": 46,
+      "rows": 1057498
+    },
+    {
+      "t": "15:36:58",
+      "win60": 1726813,
+      "srv30": 1473050,
+      "nodes": 46,
+      "rows": 1057498
+    },
+    {
+      "t": "15:37:12",
+      "win60": 1548739,
+      "srv30": 1204129,
+      "nodes": 46,
+      "rows": 1058404
+    },
+    {
+      "t": "15:37:17",
+      "win60": 1412436,
+      "srv30": 1112890,
+      "nodes": 46,
+      "rows": 1058404
+    },
+    {
+      "t": "15:37:22",
+      "win60": 1412436,
+      "srv30": 1085823,
+      "nodes": 46,
+      "rows": 1058404
+    },
+    {
+      "t": "15:37:36",
+      "win60": 1129700,
+      "srv30": 931887,
+      "nodes": 46,
+      "rows": 1059156
+    },
+    {
+      "t": "15:37:41",
+      "win60": 1129700,
+      "srv30": 865433,
+      "nodes": 46,
+      "rows": 1059156
+    },
+    {
+      "t": "15:37:46",
+      "win60": 974839,
+      "srv30": 807980,
+      "nodes": 46,
+      "rows": 1059156
+    },
+    {
+      "t": "15:38:00",
+      "win60": 888998,
+      "srv30": 761051,
+      "nodes": 46,
+      "rows": 1059509
+    },
+    {
+      "t": "15:38:05",
+      "win60": 822363,
+      "srv30": 700808,
+      "nodes": 46,
+      "rows": 1059509
+    },
+    {
+      "t": "15:38:10",
+      "win60": 822363,
+      "srv30": 671041,
+      "nodes": 46,
+      "rows": 1059509
+    },
+    {
+      "t": "15:38:24",
+      "win60": 666742,
+      "srv30": 585453,
+      "nodes": 46,
+      "rows": 1059792
+    },
+    {
+      "t": "15:38:29",
+      "win60": 666742,
+      "srv30": 548671,
+      "nodes": 46,
+      "rows": 1059792
+    },
+    {
+      "t": "15:38:34",
+      "win60": 611758,
+      "srv30": 561551,
+      "nodes": 46,
+      "rows": 1059792
+    },
+    {
+      "t": "15:38:50",
+      "win60": 583600,
+      "srv30": 498780,
+      "nodes": 46,
+      "rows": 1060035
+    },
+    {
+      "t": "15:38:55",
+      "win60": 525604,
+      "srv30": 483002,
+      "nodes": 46,
+      "rows": 1060035
+    },
+    {
+      "t": "15:39:00",
+      "win60": 525604,
+      "srv30": 467113,
+      "nodes": 46,
+      "rows": 1060035
+    },
+    {
+      "t": "15:39:14",
+      "win60": 475462,
+      "srv30": 380021,
+      "nodes": 46,
+      "rows": 1060179
+    },
+    {
+      "t": "15:39:19",
+      "win60": 457182,
+      "srv30": 360679,
+      "nodes": 46,
+      "rows": 1060179
+    },
+    {
+      "t": "15:39:24",
+      "win60": 428236,
+      "srv30": 335806,
+      "nodes": 46,
+      "rows": 1060179
+    },
+    {
+      "t": "15:39:38",
+      "win60": 350325,
+      "srv30": 266779,
+      "nodes": 46,
+      "rows": 1060273
+    },
+    {
+      "t": "15:39:43",
+      "win60": 350325,
+      "srv30": 248740,
+      "nodes": 46,
+      "rows": 1060273
+    },
+    {
+      "t": "15:39:48",
+      "win60": 306531,
+      "srv30": 229522,
+      "nodes": 46,
+      "rows": 1060273
+    },
+    {
+      "t": "15:40:01",
+      "win60": 266555,
+      "srv30": 193894,
+      "nodes": 46,
+      "rows": 1060330
+    },
+    {
+      "t": "15:40:06",
+      "win60": 227976,
+      "srv30": 163751,
+      "nodes": 46,
+      "rows": 1060330
+    },
+    {
+      "t": "15:40:11",
+      "win60": 227976,
+      "srv30": 163430,
+      "nodes": 46,
+      "rows": 1060330
+    },
+    {
+      "t": "15:40:26",
+      "win60": 182259,
+      "srv30": 154865,
+      "nodes": 46,
+      "rows": 1060375
+    },
+    {
+      "t": "15:40:31",
+      "win60": 182259,
+      "srv30": 173078,
+      "nodes": 46,
+      "rows": 1060375
+    },
+    {
+      "t": "15:40:36",
+      "win60": 167266,
+      "srv30": 153000,
+      "nodes": 46,
+      "rows": 1060375
+    },
+    {
+      "t": "15:40:49",
+      "win60": 148067,
+      "srv30": 152978,
+      "nodes": 46,
+      "rows": 1060414
+    },
+    {
+      "t": "15:40:54",
+      "win60": 134422,
+      "srv30": 125498,
+      "nodes": 46,
+      "rows": 1060414
+    },
+    {
+      "t": "15:40:59",
+      "win60": 134422,
+      "srv30": 112225,
+      "nodes": 46,
+      "rows": 1060414
+    },
+    {
+      "t": "15:41:13",
+      "win60": 116685,
+      "srv30": 80285,
+      "nodes": 46,
+      "rows": 1060437
+    },
+    {
+      "t": "15:41:18",
+      "win60": 108133,
+      "srv30": 86991,
+      "nodes": 46,
+      "rows": 1060437
+    },
+    {
+      "t": "15:41:23",
+      "win60": 104934,
+      "srv30": 72936,
+      "nodes": 46,
+      "rows": 1060437
+    },
+    {
+      "t": "15:41:37",
+      "win60": 76761,
+      "srv30": 59214,
+      "nodes": 46,
+      "rows": 1060453
+    },
+    {
+      "t": "15:41:42",
+      "win60": 76761,
+      "srv30": 67695,
+      "nodes": 46,
+      "rows": 1060453
+    },
+    {
+      "t": "15:41:47",
+      "win60": 71402,
+      "srv30": 58001,
+      "nodes": 46,
+      "rows": 1060453
+    },
+    {
+      "t": "15:42:01",
+      "win60": 59456,
+      "srv30": 52223,
+      "nodes": 46,
+      "rows": 1060465
+    },
+    {
+      "t": "15:42:06",
+      "win60": 57284,
+      "srv30": 49306,
+      "nodes": 46,
+      "rows": 1060465
+    },
+    {
+      "t": "15:42:11",
+      "win60": 57284,
+      "srv30": 42861,
+      "nodes": 46,
+      "rows": 1060465
+    },
+    {
+      "t": "15:42:25",
+      "win60": 42765,
+      "srv30": 32964,
+      "nodes": 46,
+      "rows": 1060472
+    },
+    {
+      "t": "15:42:30",
+      "win60": 42765,
+      "srv30": 34378,
+      "nodes": 46,
+      "rows": 1060472
+    },
+    {
+      "t": "15:42:35",
+      "win60": 43862,
+      "srv30": 38418,
+      "nodes": 46,
+      "rows": 1060472
+    },
+    {
+      "t": "15:42:48",
+      "win60": 37401,
+      "srv30": 40721,
+      "nodes": 46,
+      "rows": 1060479
+    },
+    {
+      "t": "15:42:53",
+      "win60": 37544,
+      "srv30": 40649,
+      "nodes": 46,
+      "rows": 1060479
+    },
+    {
+      "t": "15:42:59",
+      "win60": 38098,
+      "srv30": 40792,
+      "nodes": 46,
+      "rows": 1060479
+    },
+    {
+      "t": "15:43:12",
+      "win60": 32344,
+      "srv30": 24574,
+      "nodes": 46,
+      "rows": 1060485
+    },
+    {
+      "t": "15:43:17",
+      "win60": 28774,
+      "srv30": 24574,
+      "nodes": 46,
+      "rows": 1060485
+    },
+    {
+      "t": "15:43:22",
+      "win60": 28774,
+      "srv30": 20537,
+      "nodes": 46,
+      "rows": 1060485
+    },
+    {
+      "t": "15:43:36",
+      "win60": 22757,
+      "srv30": 16744,
+      "nodes": 46,
+      "rows": 1060488
+    },
+    {
+      "t": "15:43:41",
+      "win60": 22757,
+      "srv30": 20948,
+      "nodes": 46,
+      "rows": 1060488
+    },
+    {
+      "t": "15:43:46",
+      "win60": 24859,
+      "srv30": 12714,
+      "nodes": 46,
+      "rows": 1060488
+    },
+    {
+      "t": "15:44:00",
+      "win60": 24859,
+      "srv30": 12517,
+      "nodes": 46,
+      "rows": 1060490
+    },
+    {
+      "t": "15:44:05",
+      "win60": 24859,
+      "srv30": 8376,
+      "nodes": 46,
+      "rows": 1060490
+    },
+    {
+      "t": "15:44:10",
+      "win60": 24859,
+      "srv30": 8376,
+      "nodes": 46,
+      "rows": 1060490
+    },
+    {
+      "t": "15:44:23",
+      "win60": 24859,
+      "srv30": 4172,
+      "nodes": 46,
+      "rows": 1060491
+    },
+    {
+      "t": "15:44:28",
+      "win60": 24859,
+      "srv30": 0,
+      "nodes": 46,
+      "rows": 1060491
+    },
+    {
+      "t": "15:44:33",
+      "win60": 24859,
+      "srv30": 0,
+      "nodes": 46,
+      "rows": 1060491
+    },
+    {
+      "t": "15:44:48",
+      "win60": 24859,
+      "srv30": 0,
+      "nodes": 46,
+      "rows": 1060491
+    },
+    {
+      "t": "15:44:53",
+      "win60": 24859,
+      "srv30": 0,
+      "nodes": 46,
+      "rows": 1060491
+    },
+    {
+      "t": "15:44:58",
+      "win60": 24859,
+      "srv30": 0,
+      "nodes": 46,
+      "rows": 1060491
+    },
+    {
+      "t": "15:45:12",
+      "win60": 24859,
+      "srv30": 0,
+      "nodes": 46,
+      "rows": 1060491
+    },
+    {
+      "t": "15:45:17",
+      "win60": 24859,
+      "srv30": 0,
+      "nodes": 46,
+      "rows": 1060491
+    },
+    {
+      "t": "15:45:22",
+      "win60": 24859,
+      "srv30": 0,
+      "nodes": 46,
+      "rows": 1060491
+    },
+    {
+      "t": "15:45:35",
+      "win60": 24859,
+      "srv30": 0,
+      "nodes": 46,
+      "rows": 1060491
+    },
+    {
+      "t": "15:45:40",
+      "win60": 24859,
+      "srv30": 0,
+      "nodes": 46,
+      "rows": 1060491
+    },
+    {
+      "t": "15:45:45",
+      "win60": 24859,
+      "srv30": 0,
+      "nodes": 46,
+      "rows": 1060491
     }
   ]
 }
