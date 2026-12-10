@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>DS1017 Regen Live Dashboard</title>
+<title>DS1017 Low->High Regen Live Dashboard</title>
 <style>
   :root { --bg:#0b0f17; --card:#131a26; --border:#1f2a3c; --text:#e6edf3; --muted:#8b949e; --accent:#58a6ff; --green:#3fb950; --amber:#d29922; --red:#f85149; --purple:#bc8cff; }
   * { box-sizing:border-box; }
   body { margin:0; padding:18px 22px; background:var(--bg); color:var(--text); font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,monospace; font-size:13px; }
-  h1 { margin:0 0 6px; font-size:20px; display:flex; align-items:center; gap:10px; }
+  h1 { margin:0 0 6px; font-size:20px; display:flex; align-items:center; gap:10px; flex-wrap:wrap; }
   .sub { color:var(--muted); margin-bottom:16px; font-size:12px; }
   .badge { background:#1f6feb33; color:var(--accent); border:1px solid #1f6feb66; padding:2px 8px; border-radius:999px; font-size:11px; font-weight:600; }
   .badge.ok { background:#23863633; color:var(--green); border-color:#23863666; }
@@ -29,11 +29,9 @@
   th:first-child, td:first-child, th:nth-child(2), td:nth-child(2), th:last-child, td:last-child { text-align:left; }
   tr:hover { background:#182233; }
   .tag { padding:1px 6px; border-radius:4px; font-size:11px; font-weight:600; display:inline-block; }
-  .t-high { background:#1f6feb33; color:#79c0ff; }
-  .t-low { background:#d2992233; color:#e3b341; }
-  .t-nothink { background:#bc8cff33; color:#d2a8ff; }
-  .t-auto { background:#3fb95033; color:#56d364; }
-  .nodes-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(160px,1fr)); gap:8px; }
+  .t-high, .t-1-turn { background:#1f6feb33; color:#79c0ff; }
+  .t-3-turn { background:#bc8cff33; color:#d2a8ff; }
+  .nodes-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(175px,1fr)); gap:8px; }
   .node-box { background:#0f1520; border:1px solid var(--border); border-radius:8px; padding:8px 10px; font-size:11px; }
   .node-box.ready { border-left:3px solid var(--green); }
   .node-box.down { border-left:3px solid var(--red); opacity:0.7; }
@@ -42,46 +40,46 @@
 </style>
 </head>
 <body>
-  <h1>DeepSeek-V4.1-Flash-1017 Regen Dashboard <span id="statusBadge" class="badge ok">LIVE</span></h1>
+  <h1>DS1017 Low→High Regen Dashboard <span class="badge ok">SGLang Router · manual + min_load</span></h1>
   <div class="sub" id="subLine">Loading telemetry...</div>
 
   <div class="grid">
-    <div class="card"><div class="label">Active Nodes / GPUs</div><div class="val" id="kNodes">-</div><div class="small" id="kInflight">-</div></div>
+    <div class="card"><div class="label">Router Healthy Nodes / GPUs</div><div class="val" id="kNodes">-</div><div class="small" id="kInflight">-</div></div>
     <div class="card"><div class="label">Live Throughput (Server 30s)</div><div class="val" style="color:var(--green)" id="kSrvTps">-</div><div class="small" id="kPerNode">-</div></div>
     <div class="card"><div class="label">Client Window TPS (60s)</div><div class="val" style="color:var(--accent)" id="kWinTps">-</div><div class="small" id="kOutTok">-</div></div>
-    <div class="card"><div class="label">Progress (~16.2M rows)</div><div class="val" id="kRows">-</div><div class="small" id="kShards">-</div><div class="bar-bg"><div class="bar-fg" id="kBar" style="width:0%"></div></div></div>
+    <div class="card"><div class="label">Progress (Exact Disk Rows)</div><div class="val" id="kRows">-</div><div class="small" id="kShards">-</div><div class="bar-bg"><div class="bar-fg" id="kBar" style="width:0%"></div></div></div>
     <div class="card"><div class="label">Estimated Time Remaining</div><div class="val" style="color:var(--amber)" id="kEta">-</div><div class="small" id="kClock">-</div></div>
     <div class="card"><div class="label">DSpark Accept / Quality</div><div class="val" style="color:var(--purple)" id="kAcc">-</div><div class="small" id="kQual">-</div></div>
   </div>
 
   <div class="row2">
     <div class="panel">
-      <h2>Live Aggregate Throughput (tok/s) <span class="small" id="chartMeta">5s interval</span></h2>
+      <h2>Live Aggregate Throughput (tok/s) <span class="small">5s interval</span></h2>
       <svg id="tpsSvg" viewBox="0 0 700 170"></svg>
     </div>
     <div class="panel">
-      <h2>Per-Mode Telemetry</h2>
+      <h2>Router Load Balance (manual + min_load)</h2>
       <table>
-        <thead><tr><th>Mode</th><th>Rows</th><th>Avg</th><th>Acc%</th><th>Tr%</th><th>Emp%</th></tr></thead>
-        <tbody id="modeBody"></tbody>
+        <thead><tr><th>Metric</th><th>Value</th></tr></thead>
+        <tbody id="routerBody"></tbody>
       </table>
     </div>
   </div>
 
   <div class="panel">
-    <h2>Active DeepInfer EP8-DP8 Server Nodes <span class="small" id="nodeSum"></span></h2>
+    <h2>Active DeepInfer EP8-DP8 Workers behind SGLang Router <span class="small" id="nodeSum"></span></h2>
     <div class="nodes-grid" id="nodesGrid"></div>
   </div>
 
   <div class="panel">
-    <h2>All 35 Shuffled Datasets (Real-Time) <span class="small">click header to sort</span></h2>
+    <h2>Target Datasets (DS1017 high) <span class="small" id="dsSum">click header to sort</span></h2>
     <div style="max-height:520px; overflow:auto;">
       <table>
         <thead><tr>
-          <th onclick="sortBy('priority')">P</th>
-          <th onclick="sortBy('mode')">Mode</th>
+          <th onclick="sortBy('priority')">#</th>
+          <th onclick="sortBy('mode')">Turns</th>
           <th onclick="sortBy('done_shards')">Shards</th>
-          <th onclick="sortBy('total_rows')">Rows</th>
+          <th onclick="sortBy('total_rows')">Done / Target</th>
           <th onclick="sortBy('avg_out')">Avg</th>
           <th onclick="sortBy('p50_out')">p50</th>
           <th onclick="sortBy('p90_out')">p90</th>
@@ -96,7 +94,8 @@
   </div>
 
 <script>
-let sortKey = 'total_rows', sortAsc = false, lastData = null;
+const API_URL = 'https://raw.githubusercontent.com/terry-eo/ds1017-regen/main/stats.json';
+let sortKey = 'priority', sortAsc = true, lastData = null;
 const fmt = n => Number(n||0).toLocaleString('en-US');
 function sortBy(k){ if(sortKey===k) sortAsc=!sortAsc; else { sortKey=k; sortAsc=(k==='name'||k==='priority'); } if(lastData) renderDs(lastData.datasets); }
 
@@ -130,23 +129,23 @@ function renderChart(hist){
 }
 
 function renderDs(list){
-  const arr = [...list].sort((a,b)=>{
+  const arr = [...(list||[])].sort((a,b)=>{
     const va=a[sortKey], vb=b[sortKey];
     if(typeof va==='string') return sortAsc ? va.localeCompare(vb) : vb.localeCompare(va);
     return sortAsc ? va-vb : vb-va;
   });
   document.getElementById('dsBody').innerHTML = arr.map(d=>`
     <tr>
-      <td>P${d.priority}</td>
+      <td>${d.priority}</td>
       <td><span class="tag t-${d.mode}">${d.mode}</span></td>
       <td>${d.done_shards}/${d.total_shards}</td>
-      <td><b>${fmt(d.total_rows)}</b></td>
+      <td><b>${fmt(d.total_rows)}</b> / ${fmt(d.target_rows)}</td>
       <td>${fmt(d.avg_out)}</td>
       <td>${fmt(d.p50_out)}</td>
       <td>${fmt(d.p90_out)}</td>
-      <td>${d.accept_pct.toFixed(1)}%</td>
-      <td>${d.trunc_pct.toFixed(2)}%</td>
-      <td>${d.empty_pct.toFixed(2)}%</td>
+      <td>${Number(d.accept_pct||0).toFixed(1)}%</td>
+      <td>${Number(d.trunc_pct||0).toFixed(2)}%</td>
+      <td>${Number(d.empty_pct||0).toFixed(2)}%</td>
       <td style="font-family:monospace">${d.name}</td>
     </tr>`).join('');
 }
@@ -154,53 +153,52 @@ function renderDs(list){
 async function poll(){
   try {
     let r;
-    try {
-      r = await fetch('https://eve-filters-none-chorus.trycloudflare.com/api/stats', {cache: 'no-store'});
-      if (!r.ok) throw new Error('HTTP ' + r.status);
-    } catch(_) {
-      r = await fetch('./stats.json?t=' + Date.now(), {cache: 'no-store'});
+    if (API_URL && API_URL !== 'https://raw.githubusercontent.com/terry-eo/ds1017-regen/main/stats.json') {
+      try {
+        r = await fetch(API_URL, {cache: 'no-store'});
+        if (!r.ok) throw new Error('HTTP ' + r.status);
+      } catch(_) {
+        r = await fetch('./stats.json?t=' + Date.now(), {cache: 'no-store'});
+      }
+    } else {
+      r = await fetch('/api/stats?t=' + Date.now(), {cache: 'no-store'});
     }
     const d = await r.json();
     lastData = d;
-    if(!d.ready){
-      document.getElementById('subLine').textContent = `Waiting for client telemetry... (Registered servers: ${d.servers_unique})`;
-      return;
-    }
     document.getElementById('subLine').textContent =
-      `Updated ${d.updated_at} | ${d.num_clients} uvloop clients | elapsed ${d.elapsed_min}m | max_len=160k / max_tokens=128k / top_p=1.0`;
-    document.getElementById('kNodes').textContent = `${d.servers_ready} / ${d.servers_unique} (${d.active_gpus}G)`;
+      `Updated ${d.updated_at} | group=${d.manifest_group} | ${d.num_clients} clients | elapsed ${d.elapsed_min}m | effort=high · max_tokens=128k · temp=1.0 · top_p=1.0`;
+    document.getElementById('kNodes').textContent = `${d.router_healthy} / ${d.servers_unique} (${d.active_gpus}G)`;
     document.getElementById('kInflight').textContent = `In-flight: ${fmt(d.inflight)} / ${fmt(d.capacity)}`;
     document.getElementById('kSrvTps').textContent = `${(d.server_30s_tps/1e6).toFixed(2)}M tok/s`;
     document.getElementById('kPerNode').textContent = `${fmt(d.node_tps)}/node · ${fmt(d.gpu_tps)}/GPU`;
     document.getElementById('kWinTps').textContent = `${(d.win60s_tps/1e6).toFixed(2)}M tok/s`;
     document.getElementById('kOutTok').textContent = `Session Out: ${(d.session_out_tokens/1e9).toFixed(3)}B tok (avg ${fmt(d.avg_out)}t)`;
     document.getElementById('kRows').textContent = `${fmt(d.total_rows_done)} (${d.progress_pct}%)`;
-    document.getElementById('kShards').textContent = `Shards done: ${d.done_shards} / ${d.total_shards} | fail=${d.failed_rows}`;
+    document.getElementById('kShards').textContent = `Target: ${fmt(d.target_rows)} | Shards: ${d.done_shards}/${d.total_shards} | fail=${d.failed_rows}`;
     document.getElementById('kBar').style.width = `${Math.min(100, d.progress_pct)}%`;
-    document.getElementById('kEta').textContent = d.eta_hours > 0 ? `${d.eta_hours.toFixed(2)} h` : 'warming...';
+    document.getElementById('kEta').textContent = d.eta_hours > 0 ? `${d.eta_hours.toFixed(2)} h` : (d.num_clients ? 'warming...' : 'standby');
     document.getElementById('kClock').textContent = `Est finish: ${d.eta_clock}`;
-    document.getElementById('kAcc').textContent = `${d.accept_pct.toFixed(1)}%`;
-    document.getElementById('kQual').textContent = `trunc ${d.trunc_pct.toFixed(2)}% · empty ${d.empty_pct.toFixed(2)}%`;
+    document.getElementById('kAcc').textContent = `${Number(d.accept_pct||0).toFixed(1)}%`;
+    document.getElementById('kQual').textContent = `trunc ${Number(d.trunc_pct||0).toFixed(2)}% · empty ${Number(d.empty_pct||0).toFixed(2)}%`;
 
-    document.getElementById('modeBody').innerHTML = Object.entries(d.per_mode).map(([m,v])=>`
-      <tr>
-        <td><span class="tag t-${m}">${m}</span></td>
-        <td><b>${fmt(v.rows)}</b></td>
-        <td>${fmt(v.avg_out)}t</td>
-        <td>${v.accept_pct.toFixed(1)}%</td>
-        <td>${v.trunc_pct.toFixed(2)}%</td>
-        <td>${v.empty_pct.toFixed(2)}%</td>
-      </tr>`).join('');
+    document.getElementById('routerBody').innerHTML = `
+      <tr><td>Policy</td><td><b>manual + min_load</b></td></tr>
+      <tr><td>Router Workers</td><td><b>${d.router_healthy}</b> healthy / ${d.router_registered} reg</td></tr>
+      <tr><td>Router In-Flight</td><td><b>${fmt(d.router_inflight)}</b></td></tr>
+      <tr><td>Per-Node Load Range</td><td><b>${d.router_load_min} .. ${d.router_load_max}</b></td></tr>
+      <tr><td>Manifest Group</td><td><b>${d.manifest_group}</b> (${(d.datasets||[]).length} ds)</td></tr>
+    `;
 
     const nds = d.nodes_detail || [];
     document.getElementById('nodeSum').textContent = `${nds.filter(x=>x.status==='ready').length} ready / ${nds.length} registered`;
     document.getElementById('nodesGrid').innerHTML = nds.map(n=>`
       <div class="node-box ${n.status==='ready'?'ready':'down'}">
-        <div class="node-h">${(n.host||n.url).replace(/^c36f-[^-]+-[^-]+-/,'')}</div>
+        <div class="node-h">${String(n.host||n.url).replace(/^c36f-[^-]+-[^-]+-/,'')}</div>
         <div>TPS: <b>${fmt(Math.round(n.rolling_30s_node_tps||0))}</b>/s</div>
-        <div class="small">inf ${fmt(n.in_flight_total||0)} · acc ${(n.accept_pct||0).toFixed(1)}%</div>
+        <div class="small">rtr ${fmt(n.router_load||0)} · inf ${fmt(n.in_flight_total||0)} · acc ${Number(n.accept_pct||0).toFixed(1)}%</div>
       </div>`).join('');
 
+    document.getElementById('dsSum').textContent = `${(d.datasets||[]).length} datasets · click header to sort`;
     renderDs(d.datasets);
     renderChart(d.history);
   } catch(e) {
