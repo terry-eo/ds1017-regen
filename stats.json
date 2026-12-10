@@ -1,7 +1,7 @@
 {
   "ready": true,
   "title": "DS1017 Low->High Regen (SGLang Router: manual + min_load)",
-  "updated_at": "2026-12-10 13:52:24 KST",
+  "updated_at": "2026-12-10 13:52:55 KST",
   "manifest_group": "all17",
   "num_clients": 0,
   "elapsed_min": 0.0,
@@ -861,6 +861,48 @@
     },
     {
       "t": "13:52:22",
+      "win60": 0,
+      "srv30": 0,
+      "nodes": 11,
+      "rows": 0
+    },
+    {
+      "t": "13:52:27",
+      "win60": 0,
+      "srv30": 0,
+      "nodes": 11,
+      "rows": 0
+    },
+    {
+      "t": "13:52:32",
+      "win60": 0,
+      "srv30": 0,
+      "nodes": 11,
+      "rows": 0
+    },
+    {
+      "t": "13:52:37",
+      "win60": 0,
+      "srv30": 0,
+      "nodes": 11,
+      "rows": 0
+    },
+    {
+      "t": "13:52:42",
+      "win60": 0,
+      "srv30": 0,
+      "nodes": 11,
+      "rows": 0
+    },
+    {
+      "t": "13:52:47",
+      "win60": 0,
+      "srv30": 0,
+      "nodes": 11,
+      "rows": 0
+    },
+    {
+      "t": "13:52:52",
       "win60": 0,
       "srv30": 0,
       "nodes": 11,
