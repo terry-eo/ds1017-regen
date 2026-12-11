@@ -1,19 +1,19 @@
 {
   "ready": true,
   "title": "SO3-Mid v5.5.0 · Remy-33 DS1017 + GT-BoN Regen (SGLang Router: manual + min_load)",
-  "updated_at": "2026-12-11 22:19:15 KST",
+  "updated_at": "2026-12-11 22:19:32 KST",
   "manifest_group": "remy33_optionA",
   "num_clients": 12,
   "elapsed_min": 17.2,
   "router_registered": 86,
   "router_healthy": 86,
-  "router_inflight": 0,
-  "router_load_min": 0,
-  "router_load_max": 0,
+  "router_inflight": 18000,
+  "router_load_min": 208,
+  "router_load_max": 225,
   "servers_unique": 86,
   "servers_ready": 86,
   "active_gpus": 688,
-  "inflight": 11,
+  "inflight": 18000,
   "capacity": 132096,
   "server_30s_tps": 0,
   "win60s_tps": 48751,
@@ -66,16 +66,16 @@
       "load_s": 1703.12,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 209,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        26,
+        26,
+        27,
+        26,
+        26,
+        26,
+        26
       ],
       "completed": 84072,
       "out_tokens_total": 688140751,
@@ -83,7 +83,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 78.72,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 209,
       "url": "http://10.61.1.33:8000"
     },
     {
@@ -95,16 +95,16 @@
       "load_s": 1282.01,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 209,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        27
       ],
       "completed": 80617,
       "out_tokens_total": 654308796,
@@ -112,7 +112,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 79.11,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 209,
       "url": "http://10.61.1.34:8000"
     },
     {
@@ -124,16 +124,16 @@
       "load_s": 1285.45,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 210,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        27,
+        27,
+        26,
+        26,
+        26,
+        26,
+        26
       ],
       "completed": 80175,
       "out_tokens_total": 644187242,
@@ -141,7 +141,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 78.77,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 210,
       "url": "http://10.61.1.44:8000"
     },
     {
@@ -153,16 +153,16 @@
       "load_s": 1509.01,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 211,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        27,
+        26,
+        26,
+        26,
+        26,
+        26,
+        27,
+        27
       ],
       "completed": 82570,
       "out_tokens_total": 674342060,
@@ -170,7 +170,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 79.3,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 211,
       "url": "http://10.61.1.51:8000"
     },
     {
@@ -182,16 +182,16 @@
       "load_s": 1391.64,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 209,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        27,
+        26
       ],
       "completed": 80216,
       "out_tokens_total": 656030968,
@@ -199,7 +199,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 79.42,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 209,
       "url": "http://10.61.1.56:8000"
     },
     {
@@ -211,16 +211,16 @@
       "load_s": 1558.2,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 209,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        26,
+        26,
+        26,
+        26,
+        27,
+        26,
+        26
       ],
       "completed": 81117,
       "out_tokens_total": 664444578,
@@ -228,7 +228,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 79.88,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 209,
       "url": "http://10.61.2.11:8000"
     },
     {
@@ -240,16 +240,16 @@
       "load_s": 2330.93,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 211,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        27,
+        27,
+        27,
+        26,
+        26,
+        26,
+        26,
+        26
       ],
       "completed": 77958,
       "out_tokens_total": 637922673,
@@ -257,7 +257,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 79.34,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 211,
       "url": "http://10.61.2.12:8000"
     },
     {
@@ -269,16 +269,16 @@
       "load_s": 1553.19,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 208,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
       ],
       "completed": 83742,
       "out_tokens_total": 685756547,
@@ -286,7 +286,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 78.35,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 208,
       "url": "http://10.61.2.13:8000"
     },
     {
@@ -298,16 +298,16 @@
       "load_s": 1351.9,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 209,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        26,
+        26,
+        27,
+        26,
+        26,
+        26,
+        26
       ],
       "completed": 83155,
       "out_tokens_total": 693909433,
@@ -315,7 +315,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 79.7,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 209,
       "url": "http://10.61.2.14:8000"
     },
     {
@@ -327,16 +327,16 @@
       "load_s": 1539.52,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 210,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        27,
+        27
       ],
       "completed": 83235,
       "out_tokens_total": 684185466,
@@ -344,7 +344,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 78.56,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 210,
       "url": "http://10.61.2.15:8000"
     },
     {
@@ -356,16 +356,16 @@
       "load_s": 1474.02,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 208,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
       ],
       "completed": 82743,
       "out_tokens_total": 675275203,
@@ -373,7 +373,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 77.96,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 208,
       "url": "http://10.61.2.16:8000"
     },
     {
@@ -385,16 +385,16 @@
       "load_s": 1518.8,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 209,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        27
       ],
       "completed": 79592,
       "out_tokens_total": 653947982,
@@ -402,7 +402,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 80.07,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 209,
       "url": "http://10.61.2.21:8000"
     },
     {
@@ -414,16 +414,16 @@
       "load_s": 1364.03,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 212,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        27,
+        26,
+        26,
+        26,
+        26,
+        27,
+        27,
+        27
       ],
       "completed": 85809,
       "out_tokens_total": 710502199,
@@ -431,7 +431,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 78.76,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 212,
       "url": "http://10.61.2.22:8000"
     },
     {
@@ -443,16 +443,16 @@
       "load_s": 1504.98,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 210,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        27,
+        27
       ],
       "completed": 81840,
       "out_tokens_total": 671759323,
@@ -460,7 +460,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 78.81,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 210,
       "url": "http://10.61.2.23:8000"
     },
     {
@@ -472,16 +472,16 @@
       "load_s": 1498.55,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 209,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        27,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
       ],
       "completed": 82674,
       "out_tokens_total": 680678394,
@@ -489,7 +489,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 78.84,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 209,
       "url": "http://10.61.2.24:8000"
     },
     {
@@ -501,16 +501,16 @@
       "load_s": 1542.57,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 209,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        27,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
       ],
       "completed": 83059,
       "out_tokens_total": 679518192,
@@ -518,7 +518,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 79.44,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 209,
       "url": "http://10.61.2.25:8000"
     },
     {
@@ -530,16 +530,16 @@
       "load_s": 949.69,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 209,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        26,
+        26,
+        26,
+        26,
+        27,
+        26,
+        26
       ],
       "completed": 104334,
       "out_tokens_total": 853282334,
@@ -547,7 +547,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 77.37,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 209,
       "url": "http://10.61.2.26:8000"
     },
     {
@@ -559,16 +559,16 @@
       "load_s": 1420.16,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 208,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
       ],
       "completed": 83720,
       "out_tokens_total": 677005576,
@@ -576,7 +576,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 78.42,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 208,
       "url": "http://10.61.2.31:8000"
     },
     {
@@ -588,16 +588,16 @@
       "load_s": 1527.99,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 209,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        27,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
       ],
       "completed": 82343,
       "out_tokens_total": 683349306,
@@ -605,7 +605,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 78.7,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 209,
       "url": "http://10.61.2.33:8000"
     },
     {
@@ -617,16 +617,16 @@
       "load_s": 1505.75,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 210,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        26,
+        26,
+        26,
+        27,
+        27,
+        26,
+        26
       ],
       "completed": 84256,
       "out_tokens_total": 689698154,
@@ -634,7 +634,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 78.15,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 210,
       "url": "http://10.61.2.34:8000"
     },
     {
@@ -646,16 +646,16 @@
       "load_s": 1521.93,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 208,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
       ],
       "completed": 82092,
       "out_tokens_total": 678030737,
@@ -663,7 +663,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 79.09,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 208,
       "url": "http://10.61.2.35:8000"
     },
     {
@@ -675,16 +675,16 @@
       "load_s": 1389.75,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 209,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        27,
+        26
       ],
       "completed": 81569,
       "out_tokens_total": 672285392,
@@ -692,7 +692,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 78.48,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 209,
       "url": "http://10.61.2.74:8000"
     },
     {
@@ -704,16 +704,16 @@
       "load_s": 1493.38,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 214,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        27,
+        27,
+        27,
+        27,
+        27,
+        26,
+        26,
+        27
       ],
       "completed": 83098,
       "out_tokens_total": 678161234,
@@ -721,7 +721,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 79.21,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 214,
       "url": "http://10.61.2.76:8000"
     },
     {
@@ -733,16 +733,16 @@
       "load_s": 1555.4,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 209,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        27,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
       ],
       "completed": 80990,
       "out_tokens_total": 663831214,
@@ -750,7 +750,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 79.76,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 209,
       "url": "http://10.61.2.81:8000"
     },
     {
@@ -762,16 +762,16 @@
       "load_s": 1378.41,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 209,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        27,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
       ],
       "completed": 84846,
       "out_tokens_total": 700140950,
@@ -779,7 +779,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 78.79,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 209,
       "url": "http://10.61.2.82:8000"
     },
     {
@@ -791,16 +791,16 @@
       "load_s": 1382.05,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 208,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
       ],
       "completed": 80817,
       "out_tokens_total": 670793263,
@@ -808,7 +808,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 80.15,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 208,
       "url": "http://10.61.2.83:8000"
     },
     {
@@ -820,16 +820,16 @@
       "load_s": 1449.87,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 208,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
       ],
       "completed": 80989,
       "out_tokens_total": 671741499,
@@ -837,7 +837,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 79.21,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 208,
       "url": "http://10.61.2.84:8000"
     },
     {
@@ -849,16 +849,16 @@
       "load_s": 1542.74,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 208,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
       ],
       "completed": 84317,
       "out_tokens_total": 693408927,
@@ -866,7 +866,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 78.36,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 208,
       "url": "http://10.61.2.85:8000"
     },
     {
@@ -878,16 +878,16 @@
       "load_s": 1383.01,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 209,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        26,
+        26,
+        26,
+        27,
+        26,
+        26,
+        26
       ],
       "completed": 81702,
       "out_tokens_total": 679753878,
@@ -895,7 +895,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 80.96,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 209,
       "url": "http://10.61.2.86:8000"
     },
     {
@@ -907,16 +907,16 @@
       "load_s": 1468.35,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 209,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        26,
+        26,
+        26,
+        27,
+        26,
+        26,
+        26
       ],
       "completed": 83343,
       "out_tokens_total": 684371685,
@@ -924,7 +924,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 79.04,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 209,
       "url": "http://10.61.4.11:8000"
     },
     {
@@ -936,16 +936,16 @@
       "load_s": 1361.55,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 209,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        27,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
       ],
       "completed": 82956,
       "out_tokens_total": 685727389,
@@ -953,7 +953,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 79.95,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 209,
       "url": "http://10.61.4.12:8000"
     },
     {
@@ -965,16 +965,16 @@
       "load_s": 1517.75,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 209,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        26,
+        27,
+        26,
+        26,
+        26,
+        26,
+        26
       ],
       "completed": 82656,
       "out_tokens_total": 679470474,
@@ -982,7 +982,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 79.09,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 209,
       "url": "http://10.61.4.13:8000"
     },
     {
@@ -994,16 +994,16 @@
       "load_s": 4497.24,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 209,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        27
       ],
       "completed": 64950,
       "out_tokens_total": 509391604,
@@ -1011,7 +1011,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 80.45,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 209,
       "url": "http://10.61.4.14:8000"
     },
     {
@@ -1023,16 +1023,16 @@
       "load_s": 1467.72,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 209,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        27,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
       ],
       "completed": 81636,
       "out_tokens_total": 667266738,
@@ -1040,7 +1040,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 79.46,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 209,
       "url": "http://10.61.4.15:8000"
     },
     {
@@ -1052,16 +1052,16 @@
       "load_s": 1361.18,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 208,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
       ],
       "completed": 85872,
       "out_tokens_total": 705537662,
@@ -1069,7 +1069,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 78.74,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 208,
       "url": "http://10.61.4.16:8000"
     },
     {
@@ -1081,16 +1081,16 @@
       "load_s": 1504.38,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 208,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
       ],
       "completed": 82567,
       "out_tokens_total": 675947851,
@@ -1098,7 +1098,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 79.07,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 208,
       "url": "http://10.61.4.22:8000"
     },
     {
@@ -1110,16 +1110,16 @@
       "load_s": 1516.1,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 208,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
       ],
       "completed": 82646,
       "out_tokens_total": 682351583,
@@ -1127,7 +1127,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 78.95,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 208,
       "url": "http://10.61.4.24:8000"
     },
     {
@@ -1139,16 +1139,16 @@
       "load_s": 1511.26,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 225,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        28,
+        28,
+        28,
+        28,
+        29,
+        28,
+        28,
+        28
       ],
       "completed": 79782,
       "out_tokens_total": 650081371,
@@ -1156,7 +1156,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 81.14,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 225,
       "url": "http://10.61.4.25:8000"
     },
     {
@@ -1168,16 +1168,16 @@
       "load_s": 1504.0,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 209,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        27
       ],
       "completed": 83889,
       "out_tokens_total": 683764140,
@@ -1185,7 +1185,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 78.72,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 209,
       "url": "http://10.61.4.26:8000"
     },
     {
@@ -1197,16 +1197,16 @@
       "load_s": 1509.31,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 209,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        26,
+        26,
+        27,
+        26,
+        26,
+        26,
+        26
       ],
       "completed": 82493,
       "out_tokens_total": 678888171,
@@ -1214,7 +1214,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 79.15,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 209,
       "url": "http://10.61.4.31:8000"
     },
     {
@@ -1226,16 +1226,16 @@
       "load_s": 1527.33,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 209,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        27,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
       ],
       "completed": 81670,
       "out_tokens_total": 671996219,
@@ -1243,7 +1243,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 78.83,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 209,
       "url": "http://10.61.4.63:8000"
     },
     {
@@ -1255,16 +1255,16 @@
       "load_s": 1445.41,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 208,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
       ],
       "completed": 82459,
       "out_tokens_total": 675823098,
@@ -1272,7 +1272,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 78.72,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 208,
       "url": "http://10.61.4.86:8000"
     },
     {
@@ -1284,16 +1284,16 @@
       "load_s": 1391.08,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 208,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
       ],
       "completed": 81417,
       "out_tokens_total": 674038558,
@@ -1301,7 +1301,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 78.93,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 208,
       "url": "http://10.61.5.13:8000"
     },
     {
@@ -1313,16 +1313,16 @@
       "load_s": 1446.08,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 209,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        27,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
       ],
       "completed": 83941,
       "out_tokens_total": 689777093,
@@ -1330,7 +1330,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 78.95,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 209,
       "url": "http://10.61.5.14:8000"
     },
     {
@@ -1342,16 +1342,16 @@
       "load_s": 1438.18,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 210,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        27,
+        27,
+        26,
+        26,
+        26,
+        26,
+        26
       ],
       "completed": 83608,
       "out_tokens_total": 682987659,
@@ -1359,7 +1359,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 79.4,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 210,
       "url": "http://10.61.5.15:8000"
     },
     {
@@ -1371,16 +1371,16 @@
       "load_s": 1511.87,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 208,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
       ],
       "completed": 80386,
       "out_tokens_total": 660145973,
@@ -1388,7 +1388,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 79.69,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 208,
       "url": "http://10.61.5.16:8000"
     },
     {
@@ -1400,16 +1400,16 @@
       "load_s": 1546.52,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 208,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
       ],
       "completed": 82154,
       "out_tokens_total": 669304659,
@@ -1417,7 +1417,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 79.42,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 208,
       "url": "http://10.61.5.21:8000"
     },
     {
@@ -1429,16 +1429,16 @@
       "load_s": 1478.33,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 209,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        27,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
       ],
       "completed": 81097,
       "out_tokens_total": 664679088,
@@ -1446,7 +1446,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 78.67,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 209,
       "url": "http://10.61.5.22:8000"
     },
     {
@@ -1458,16 +1458,16 @@
       "load_s": 1529.29,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 209,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        26,
+        26,
+        26,
+        26,
+        27,
+        26,
+        26
       ],
       "completed": 84116,
       "out_tokens_total": 691386181,
@@ -1475,7 +1475,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 78.5,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 209,
       "url": "http://10.61.5.23:8000"
     },
     {
@@ -1487,16 +1487,16 @@
       "load_s": 1521.21,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 208,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
       ],
       "completed": 82727,
       "out_tokens_total": 680179829,
@@ -1504,7 +1504,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 78.64,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 208,
       "url": "http://10.61.5.24:8000"
     },
     {
@@ -1516,16 +1516,16 @@
       "load_s": 1499.94,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 208,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
       ],
       "completed": 83253,
       "out_tokens_total": 681441899,
@@ -1533,7 +1533,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 78.77,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 208,
       "url": "http://10.61.5.25:8000"
     },
     {
@@ -1545,16 +1545,16 @@
       "load_s": 1470.36,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 209,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        27,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
       ],
       "completed": 81275,
       "out_tokens_total": 663207669,
@@ -1562,7 +1562,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 79.25,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 209,
       "url": "http://10.61.5.26:8000"
     },
     {
@@ -1574,16 +1574,16 @@
       "load_s": 1515.2,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 209,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        27,
+        26
       ],
       "completed": 81878,
       "out_tokens_total": 672502415,
@@ -1591,7 +1591,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 78.82,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 209,
       "url": "http://10.61.5.31:8000"
     },
     {
@@ -1603,16 +1603,16 @@
       "load_s": 1553.4,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 210,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        26,
+        26,
+        26,
+        26,
+        27,
+        27,
+        26
       ],
       "completed": 83648,
       "out_tokens_total": 681749035,
@@ -1620,7 +1620,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 78.67,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 210,
       "url": "http://10.61.5.32:8000"
     },
     {
@@ -1632,16 +1632,16 @@
       "load_s": 1452.92,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 209,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        27
       ],
       "completed": 82240,
       "out_tokens_total": 680920333,
@@ -1649,7 +1649,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 79.48,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 209,
       "url": "http://10.61.5.33:8000"
     },
     {
@@ -1661,16 +1661,16 @@
       "load_s": 1414.5,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 209,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        26,
+        26,
+        26,
+        26,
+        27,
+        26,
+        26
       ],
       "completed": 85681,
       "out_tokens_total": 707140937,
@@ -1678,7 +1678,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 78.82,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 209,
       "url": "http://10.61.5.34:8000"
     },
     {
@@ -1690,16 +1690,16 @@
       "load_s": 1526.05,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 211,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        26,
+        27,
+        27,
+        27,
+        26,
+        26,
+        26
       ],
       "completed": 83833,
       "out_tokens_total": 685156359,
@@ -1707,7 +1707,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 78.66,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 211,
       "url": "http://10.61.5.35:8000"
     },
     {
@@ -1719,16 +1719,16 @@
       "load_s": 1525.41,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 209,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        27,
+        26
       ],
       "completed": 83318,
       "out_tokens_total": 681306887,
@@ -1736,7 +1736,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 78.91,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 209,
       "url": "http://10.61.5.36:8000"
     },
     {
@@ -1748,16 +1748,16 @@
       "load_s": 1427.01,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 209,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        27,
+        26
       ],
       "completed": 84630,
       "out_tokens_total": 693597284,
@@ -1765,7 +1765,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 79.1,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 209,
       "url": "http://10.61.5.41:8000"
     },
     {
@@ -1777,16 +1777,16 @@
       "load_s": 1523.89,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 209,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        26,
+        26,
+        26,
+        26,
+        27,
+        26,
+        26
       ],
       "completed": 81614,
       "out_tokens_total": 671680831,
@@ -1794,7 +1794,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 80.3,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 209,
       "url": "http://10.61.5.42:8000"
     },
     {
@@ -1806,16 +1806,16 @@
       "load_s": 1530.75,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 208,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
       ],
       "completed": 82469,
       "out_tokens_total": 680598849,
@@ -1823,7 +1823,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 77.72,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 208,
       "url": "http://10.61.5.43:8000"
     },
     {
@@ -1835,16 +1835,16 @@
       "load_s": 1509.26,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 209,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        26,
+        26,
+        26,
+        27,
+        26,
+        26,
+        26
       ],
       "completed": 84399,
       "out_tokens_total": 686342086,
@@ -1852,7 +1852,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 78.57,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 209,
       "url": "http://10.61.5.44:8000"
     },
     {
@@ -1864,16 +1864,16 @@
       "load_s": 1499.31,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 208,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
       ],
       "completed": 81885,
       "out_tokens_total": 674757625,
@@ -1881,7 +1881,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 79.5,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 208,
       "url": "http://10.61.5.45:8000"
     },
     {
@@ -1893,16 +1893,16 @@
       "load_s": 1403.19,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 208,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
       ],
       "completed": 85518,
       "out_tokens_total": 703302835,
@@ -1910,7 +1910,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 79.88,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 208,
       "url": "http://10.61.5.46:8000"
     },
     {
@@ -1922,16 +1922,16 @@
       "load_s": 1516.91,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 210,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        27,
+        27
       ],
       "completed": 84570,
       "out_tokens_total": 686400785,
@@ -1939,7 +1939,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 78.51,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 210,
       "url": "http://10.61.5.51:8000"
     },
     {
@@ -1951,16 +1951,16 @@
       "load_s": 1506.28,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 209,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        27,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
       ],
       "completed": 81802,
       "out_tokens_total": 669384708,
@@ -1968,7 +1968,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 78.82,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 209,
       "url": "http://10.61.5.52:8000"
     },
     {
@@ -1980,16 +1980,16 @@
       "load_s": 1508.56,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 209,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        26,
+        26,
+        27,
+        26,
+        26,
+        26,
+        26
       ],
       "completed": 80008,
       "out_tokens_total": 659468972,
@@ -1997,7 +1997,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 79.32,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 209,
       "url": "http://10.61.5.53:8000"
     },
     {
@@ -2009,16 +2009,16 @@
       "load_s": 1451.82,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 209,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        27,
+        26
       ],
       "completed": 83986,
       "out_tokens_total": 690067853,
@@ -2026,7 +2026,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 78.69,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 209,
       "url": "http://10.61.5.54:8000"
     },
     {
@@ -2038,16 +2038,16 @@
       "load_s": 1526.95,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 210,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        27,
+        27,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
       ],
       "completed": 83336,
       "out_tokens_total": 684335764,
@@ -2055,7 +2055,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 78.86,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 210,
       "url": "http://10.61.5.55:8000"
     },
     {
@@ -2067,16 +2067,16 @@
       "load_s": 1390.86,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 212,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        26,
+        26,
+        26,
+        27,
+        27,
+        27,
+        27
       ],
       "completed": 85290,
       "out_tokens_total": 708984677,
@@ -2084,7 +2084,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 78.85,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 212,
       "url": "http://10.61.5.56:8000"
     },
     {
@@ -2096,16 +2096,16 @@
       "load_s": 1503.94,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 210,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        27,
+        27
       ],
       "completed": 82849,
       "out_tokens_total": 678609830,
@@ -2113,7 +2113,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 78.53,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 210,
       "url": "http://10.61.5.61:8000"
     },
     {
@@ -2125,16 +2125,16 @@
       "load_s": 1355.85,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 209,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        27,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
       ],
       "completed": 85917,
       "out_tokens_total": 708188933,
@@ -2142,7 +2142,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 79.18,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 209,
       "url": "http://10.61.5.62:8000"
     },
     {
@@ -2154,16 +2154,16 @@
       "load_s": 1525.99,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 208,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
       ],
       "completed": 80766,
       "out_tokens_total": 669597192,
@@ -2171,7 +2171,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 78.83,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 208,
       "url": "http://10.61.5.63:8000"
     },
     {
@@ -2183,16 +2183,16 @@
       "load_s": 1430.71,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 208,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
       ],
       "completed": 82230,
       "out_tokens_total": 677878403,
@@ -2200,7 +2200,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 80.23,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 208,
       "url": "http://10.61.5.64:8000"
     },
     {
@@ -2212,16 +2212,16 @@
       "load_s": 1465.19,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 217,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        27,
+        27,
+        27,
+        28,
+        27,
+        27,
+        27,
+        27
       ],
       "completed": 83249,
       "out_tokens_total": 688687128,
@@ -2229,7 +2229,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 78.68,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 217,
       "url": "http://10.61.5.65:8000"
     },
     {
@@ -2241,16 +2241,16 @@
       "load_s": 1486.09,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 208,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
       ],
       "completed": 82895,
       "out_tokens_total": 681410680,
@@ -2258,7 +2258,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 78.15,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 208,
       "url": "http://10.61.5.66:8000"
     },
     {
@@ -2270,16 +2270,16 @@
       "load_s": 1362.29,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 209,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        26,
+        27,
+        26,
+        26,
+        26,
+        26,
+        26
       ],
       "completed": 82716,
       "out_tokens_total": 688584921,
@@ -2287,7 +2287,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 79.47,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 209,
       "url": "http://10.61.5.71:8000"
     },
     {
@@ -2299,16 +2299,16 @@
       "load_s": 1405.07,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 209,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        26,
+        26,
+        27,
+        26,
+        26,
+        26,
+        26
       ],
       "completed": 81945,
       "out_tokens_total": 677928259,
@@ -2316,7 +2316,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 80.88,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 209,
       "url": "http://10.61.5.72:8000"
     },
     {
@@ -2328,16 +2328,16 @@
       "load_s": 1487.65,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 208,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
       ],
       "completed": 85140,
       "out_tokens_total": 695071014,
@@ -2345,7 +2345,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 78.68,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 208,
       "url": "http://10.61.5.73:8000"
     },
     {
@@ -2357,16 +2357,16 @@
       "load_s": 1375.03,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 209,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        27,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
       ],
       "completed": 83216,
       "out_tokens_total": 685773264,
@@ -2374,7 +2374,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 79.14,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 209,
       "url": "http://10.61.5.74:8000"
     },
     {
@@ -2386,16 +2386,16 @@
       "load_s": 1440.5,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 208,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
       ],
       "completed": 83906,
       "out_tokens_total": 689794342,
@@ -2403,7 +2403,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 79.14,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 208,
       "url": "http://10.61.5.75:8000"
     },
     {
@@ -2415,16 +2415,16 @@
       "load_s": 1461.53,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 209,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        27,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
       ],
       "completed": 84132,
       "out_tokens_total": 685752452,
@@ -2432,7 +2432,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 78.86,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 209,
       "url": "http://10.61.5.76:8000"
     },
     {
@@ -2444,16 +2444,16 @@
       "load_s": 1425.07,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 209,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        26,
+        26,
+        27,
+        26,
+        26,
+        26,
+        26
       ],
       "completed": 85434,
       "out_tokens_total": 699617591,
@@ -2461,7 +2461,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 78.41,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 209,
       "url": "http://10.61.5.81:8000"
     },
     {
@@ -2473,16 +2473,16 @@
       "load_s": 1461.09,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 209,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        26,
+        26,
+        26,
+        27,
+        26,
+        26,
+        26
       ],
       "completed": 81523,
       "out_tokens_total": 667636759,
@@ -2490,7 +2490,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 79.35,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 209,
       "url": "http://10.61.5.82:8000"
     },
     {
@@ -2502,16 +2502,16 @@
       "load_s": 1486.31,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 209,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        26,
+        26,
+        26,
+        26,
+        27,
+        26,
+        26
       ],
       "completed": 84499,
       "out_tokens_total": 687580749,
@@ -2519,7 +2519,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 78.79,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 209,
       "url": "http://10.61.5.83:8000"
     },
     {
@@ -2531,16 +2531,16 @@
       "load_s": 1510.12,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 0,
+      "in_flight_total": 209,
       "in_flight_per_rank": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        27
       ],
       "completed": 82919,
       "out_tokens_total": 679922668,
@@ -2548,7 +2548,7 @@
       "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 78.6,
       "router_healthy": true,
-      "router_load": 0,
+      "router_load": 209,
       "url": "http://10.61.5.84:8000"
     }
   ],
@@ -3116,20 +3116,6 @@
     }
   ],
   "history": [
-    {
-      "t": "19:49:56",
-      "win60": 4165822,
-      "srv30": 5222227,
-      "nodes": 100,
-      "rows": 415990
-    },
-    {
-      "t": "19:50:01",
-      "win60": 4180255,
-      "srv30": 5228267,
-      "nodes": 100,
-      "rows": 415990
-    },
     {
       "t": "19:50:06",
       "win60": 4194281,
@@ -8151,6 +8137,20 @@
     },
     {
       "t": "22:18:48",
+      "win60": 48751,
+      "srv30": 0,
+      "nodes": 86,
+      "rows": 7392470
+    },
+    {
+      "t": "22:19:26",
+      "win60": 48751,
+      "srv30": 0,
+      "nodes": 86,
+      "rows": 7392470
+    },
+    {
+      "t": "22:19:31",
       "win60": 48751,
       "srv30": 0,
       "nodes": 86,
