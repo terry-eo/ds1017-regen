@@ -1,27 +1,27 @@
 {
   "ready": true,
   "title": "SO3-Mid v5.5.0 · Remy-33 DS1017 + GT-BoN Regen (SGLang Router: manual + min_load)",
-  "updated_at": "2026-12-11 22:17:53 KST",
+  "updated_at": "2026-12-11 22:18:09 KST",
   "manifest_group": "remy33_optionA",
   "num_clients": 12,
-  "elapsed_min": 17.0,
+  "elapsed_min": 17.2,
   "router_registered": 86,
   "router_healthy": 86,
-  "router_inflight": 2,
+  "router_inflight": 0,
   "router_load_min": 0,
-  "router_load_max": 1,
+  "router_load_max": 0,
   "servers_unique": 86,
   "servers_ready": 86,
   "active_gpus": 688,
-  "inflight": 12,
+  "inflight": 11,
   "capacity": 132096,
-  "server_30s_tps": 17476,
-  "win60s_tps": 48752,
-  "avg_tps": 943709,
-  "node_tps": 203,
-  "gpu_tps": 25,
-  "session_out_tokens": 914922489,
-  "avg_out": 9207,
+  "server_30s_tps": 26215,
+  "win60s_tps": 48751,
+  "avg_tps": 942823,
+  "node_tps": 305,
+  "gpu_tps": 38,
+  "session_out_tokens": 915053561,
+  "avg_out": 9208,
   "target_rows": 7392464,
   "total_rows_done": 7392464,
   "progress_pct": 100.0,
@@ -36,7 +36,7 @@
   "per_mode": {
     "max": {
       "rows": 2223979,
-      "avg_out": 12354,
+      "avg_out": 12357,
       "accept_pct": 60.4,
       "trunc_pct": 0.08,
       "empty_pct": 0.13
@@ -66,10 +66,10 @@
       "load_s": 1703.12,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 1,
+      "in_flight_total": 0,
       "in_flight_per_rank": [
         0,
-        1,
+        0,
         0,
         0,
         0,
@@ -77,13 +77,13 @@
         0,
         0
       ],
-      "completed": 84071,
-      "out_tokens_total": 688009679,
-      "rolling_30s_node_tps": 0.0,
-      "rolling_30s_gpu_tps": 0.0,
-      "accept_pct": 78.73,
+      "completed": 84072,
+      "out_tokens_total": 688140751,
+      "rolling_30s_node_tps": 4369.1,
+      "rolling_30s_gpu_tps": 546.1,
+      "accept_pct": 78.72,
       "router_healthy": true,
-      "router_load": 1,
+      "router_load": 0,
       "url": "http://10.61.1.33:8000"
     },
     {
@@ -2357,24 +2357,24 @@
       "load_s": 1375.03,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 1,
+      "in_flight_total": 0,
       "in_flight_per_rank": [
         0,
         0,
         0,
         0,
         0,
-        1,
+        0,
         0,
         0
       ],
-      "completed": 83215,
-      "out_tokens_total": 685642192,
-      "rolling_30s_node_tps": 0.0,
-      "rolling_30s_gpu_tps": 0.0,
-      "accept_pct": 79.15,
+      "completed": 83216,
+      "out_tokens_total": 685773264,
+      "rolling_30s_node_tps": 4369.1,
+      "rolling_30s_gpu_tps": 546.1,
+      "accept_pct": 79.14,
       "router_healthy": true,
-      "router_load": 1,
+      "router_load": 0,
       "url": "http://10.61.5.74:8000"
     },
     {
@@ -2869,12 +2869,12 @@
       "total_shards": 24,
       "target_rows": 115618,
       "total_rows": 115614,
-      "avg_out": 28025,
+      "avg_out": 28060,
       "p50_out": 131072,
       "p90_out": 131072,
       "accept_pct": 57.9,
-      "trunc_pct": 0.38,
-      "empty_pct": 0.31
+      "trunc_pct": 0.41,
+      "empty_pct": 0.34
     },
     {
       "priority": 20,
@@ -3116,20 +3116,6 @@
     }
   ],
   "history": [
-    {
-      "t": "19:49:22",
-      "win60": 4041042,
-      "srv30": 5279972,
-      "nodes": 100,
-      "rows": 394911
-    },
-    {
-      "t": "19:49:27",
-      "win60": 4061703,
-      "srv30": 5289288,
-      "nodes": 100,
-      "rows": 394911
-    },
     {
       "t": "19:49:36",
       "win60": 4068845,
@@ -8153,6 +8139,20 @@
       "t": "22:17:51",
       "win60": 48752,
       "srv30": 17476,
+      "nodes": 86,
+      "rows": 7392464
+    },
+    {
+      "t": "22:17:56",
+      "win60": 46567,
+      "srv30": 21846,
+      "nodes": 86,
+      "rows": 7392464
+    },
+    {
+      "t": "22:18:01",
+      "win60": 48751,
+      "srv30": 26215,
       "nodes": 86,
       "rows": 7392464
     }
