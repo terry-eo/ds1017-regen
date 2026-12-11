@@ -1,7 +1,7 @@
 {
   "ready": true,
   "title": "SO3-Mid v5.5.0 · Remy-33 DS1017 + GT-BoN Regen (SGLang Router: manual + min_load)",
-  "updated_at": "2026-12-11 23:21:26 KST",
+  "updated_at": "2026-12-11 23:21:43 KST",
   "manifest_group": "remy33_optionA",
   "num_clients": 0,
   "elapsed_min": 0.0,
@@ -15,11 +15,11 @@
   "active_gpus": 512,
   "inflight": 2,
   "capacity": 196608,
-  "server_30s_tps": 11311,
+  "server_30s_tps": 7382,
   "win60s_tps": 0,
   "avg_tps": 0,
-  "node_tps": 177,
-  "gpu_tps": 22,
+  "node_tps": 115,
+  "gpu_tps": 14,
   "session_out_tokens": 0,
   "avg_out": 0,
   "target_rows": 7392464,
@@ -1558,8 +1558,8 @@
       ],
       "completed": 93368,
       "out_tokens_total": 759575017,
-      "rolling_30s_node_tps": 3928.1,
-      "rolling_30s_gpu_tps": 491.0,
+      "rolling_30s_node_tps": 0.0,
+      "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 77.97,
       "router_healthy": true,
       "router_load": 0,
@@ -2478,20 +2478,6 @@
     }
   ],
   "history": [
-    {
-      "t": "20:19:05",
-      "win60": 6182537,
-      "srv30": 6221468,
-      "nodes": 101,
-      "rows": 1563254
-    },
-    {
-      "t": "20:19:10",
-      "win60": 6210730,
-      "srv30": 6267861,
-      "nodes": 101,
-      "rows": 1563254
-    },
     {
       "t": "20:19:28",
       "win60": 6261012,
@@ -7515,6 +7501,20 @@
       "t": "23:21:21",
       "win60": 0,
       "srv30": 11311,
+      "nodes": 64,
+      "rows": 7392470
+    },
+    {
+      "t": "23:21:26",
+      "win60": 0,
+      "srv30": 7382,
+      "nodes": 64,
+      "rows": 7392470
+    },
+    {
+      "t": "23:21:31",
+      "win60": 0,
+      "srv30": 7382,
       "nodes": 64,
       "rows": 7392470
     }
