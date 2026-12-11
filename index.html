@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>DS1017 Low->High Regen Live Dashboard</title>
+<title>SO3-Mid v5.5.0 · Remy-33 DS1017 + GT-BoN Regen Live Dashboard</title>
 <style>
   :root { --bg:#0b0f17; --card:#131a26; --border:#1f2a3c; --text:#e6edf3; --muted:#8b949e; --accent:#58a6ff; --green:#3fb950; --amber:#d29922; --red:#f85149; --purple:#bc8cff; }
   * { box-sizing:border-box; }
@@ -94,7 +94,7 @@
   </div>
 
 <script>
-const API_URL = 'https://hampshire-injection-executed-stationery.trycloudflare.com/api/stats';
+const API_URL = 'https://raw.githubusercontent.com/terry-eo/ds1017-regen/main/stats.json';
 let sortKey = 'priority', sortAsc = true, lastData = null;
 const fmt = n => Number(n||0).toLocaleString('en-US');
 function sortBy(k){ if(sortKey===k) sortAsc=!sortAsc; else { sortKey=k; sortAsc=(k==='name'||k==='priority'); } if(lastData) renderDs(lastData.datasets); }
@@ -166,7 +166,7 @@ async function poll(){
     const d = await r.json();
     lastData = d;
     document.getElementById('subLine').textContent =
-      `Updated ${d.updated_at} | group=${d.manifest_group} | ${d.num_clients} clients | elapsed ${d.elapsed_min}m | effort=high · max_tokens=128k · temp=1.0 · top_p=1.0`;
+      `Updated ${d.updated_at} | group=${d.manifest_group} | ${d.num_clients} clients | elapsed ${d.elapsed_min}m | v5.5.0 · high(21) + nothink(12) + GT-BoN(7) · elastic 94n+`;
     document.getElementById('kNodes').textContent = `${d.router_healthy} / ${d.servers_unique} (${d.active_gpus}G)`;
     document.getElementById('kInflight').textContent = `In-flight: ${fmt(d.inflight)} / ${fmt(d.capacity)}`;
     document.getElementById('kSrvTps').textContent = `${(d.server_30s_tps/1e6).toFixed(2)}M tok/s`;
