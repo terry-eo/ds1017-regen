@@ -1,25 +1,25 @@
 {
   "ready": true,
   "title": "SO3-Mid v5.5.0 · Remy-33 DS1017 + GT-BoN Regen (SGLang Router: manual + min_load)",
-  "updated_at": "2026-12-11 23:15:21 KST",
+  "updated_at": "2026-12-11 23:15:38 KST",
   "manifest_group": "remy33_optionA",
   "num_clients": 0,
   "elapsed_min": 0.0,
   "router_registered": 103,
   "router_healthy": 103,
-  "router_inflight": 53,
+  "router_inflight": 52,
   "router_load_min": 0,
   "router_load_max": 2,
   "servers_unique": 103,
   "servers_ready": 103,
   "active_gpus": 824,
-  "inflight": 53,
+  "inflight": 52,
   "capacity": 316416,
-  "server_30s_tps": 19614,
+  "server_30s_tps": 17690,
   "win60s_tps": 0,
   "avg_tps": 0,
-  "node_tps": 190,
-  "gpu_tps": 24,
+  "node_tps": 172,
+  "gpu_tps": 21,
   "session_out_tokens": 0,
   "avg_out": 0,
   "target_rows": 7392464,
@@ -1326,8 +1326,8 @@
       ],
       "completed": 93866,
       "out_tokens_total": 760757258,
-      "rolling_30s_node_tps": 2868.0,
-      "rolling_30s_gpu_tps": 358.5,
+      "rolling_30s_node_tps": 0.0,
+      "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 76.99,
       "router_healthy": true,
       "router_load": 0,
@@ -2502,7 +2502,7 @@
       "load_s": 1451.82,
       "max_num_seqs_per_gpu": 384,
       "node_capacity": 3072,
-      "in_flight_total": 1,
+      "in_flight_total": 0,
       "in_flight_per_rank": [
         0,
         0,
@@ -2511,15 +2511,15 @@
         0,
         0,
         0,
-        1
+        0
       ],
-      "completed": 95028,
-      "out_tokens_total": 771732547,
-      "rolling_30s_node_tps": 0.0,
-      "rolling_30s_gpu_tps": 0.0,
+      "completed": 95029,
+      "out_tokens_total": 771813096,
+      "rolling_30s_node_tps": 2685.0,
+      "rolling_30s_gpu_tps": 335.6,
       "accept_pct": 76.77,
       "router_healthy": true,
-      "router_load": 1,
+      "router_load": 0,
       "url": "http://10.61.5.54:8000"
     },
     {
@@ -2544,8 +2544,8 @@
       ],
       "completed": 94288,
       "out_tokens_total": 765916536,
-      "rolling_30s_node_tps": 1740.9,
-      "rolling_30s_gpu_tps": 217.6,
+      "rolling_30s_node_tps": 0.0,
+      "rolling_30s_gpu_tps": 0.0,
       "accept_pct": 76.98,
       "router_healthy": true,
       "router_load": 0,
@@ -3609,13 +3609,6 @@
     }
   ],
   "history": [
-    {
-      "t": "20:15:04",
-      "win60": 6121758,
-      "srv30": 6134317,
-      "nodes": 101,
-      "rows": 1393100
-    },
     {
       "t": "20:15:21",
       "win60": 6190993,
@@ -8646,6 +8639,13 @@
       "t": "23:15:17",
       "win60": 0,
       "srv30": 19614,
+      "nodes": 103,
+      "rows": 7392470
+    },
+    {
+      "t": "23:15:22",
+      "win60": 0,
+      "srv30": 17690,
       "nodes": 103,
       "rows": 7392470
     }
