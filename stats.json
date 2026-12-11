@@ -1,9 +1,9 @@
 {
   "ready": true,
   "title": "SO3-Mid v5.5.0 · Remy-33 DS1017 + GT-BoN Regen (SGLang Router: manual + min_load)",
-  "updated_at": "2026-12-11 22:21:27 KST",
+  "updated_at": "2026-12-11 22:21:44 KST",
   "manifest_group": "remy33_optionA",
-  "num_clients": 11,
+  "num_clients": 8,
   "elapsed_min": 17.2,
   "router_registered": 88,
   "router_healthy": 88,
@@ -14,14 +14,14 @@
   "servers_ready": 88,
   "active_gpus": 704,
   "inflight": 2390,
-  "capacity": 121088,
+  "capacity": 88064,
   "server_30s_tps": 820376,
-  "win60s_tps": 42870,
-  "avg_tps": 896232,
+  "win60s_tps": 36697,
+  "avg_tps": 626068,
   "node_tps": 9322,
   "gpu_tps": 1165,
-  "session_out_tokens": 874166213,
-  "avg_out": 9324,
+  "session_out_tokens": 618280043,
+  "avg_out": 9347,
   "target_rows": 7392464,
   "total_rows_done": 7392470,
   "progress_pct": 100.0,
@@ -30,30 +30,30 @@
   "failed_rows": 0,
   "eta_hours": 0.0,
   "eta_clock": "DONE",
-  "accept_pct": 63.5,
-  "trunc_pct": 0.99,
-  "empty_pct": 1.04,
+  "accept_pct": 62.9,
+  "trunc_pct": 0.7,
+  "empty_pct": 0.94,
   "per_mode": {
     "max": {
       "rows": 2223985,
-      "avg_out": 12804,
-      "accept_pct": 60.3,
+      "avg_out": 12934,
+      "accept_pct": 60.1,
       "trunc_pct": 0.09,
       "empty_pct": 0.14
     },
     "high": {
       "rows": 2282534,
-      "avg_out": 8456,
-      "accept_pct": 65.4,
+      "avg_out": 8556,
+      "accept_pct": 65.3,
       "trunc_pct": 0.01,
-      "empty_pct": 0.56
+      "empty_pct": 0.71
     },
     "nothink": {
       "rows": 2885951,
-      "avg_out": 6152,
-      "accept_pct": 69.0,
-      "trunc_pct": 3.13,
-      "empty_pct": 2.65
+      "avg_out": 5006,
+      "accept_pct": 67.8,
+      "trunc_pct": 2.49,
+      "empty_pct": 2.43
     }
   },
   "nodes_detail": [
@@ -2621,12 +2621,12 @@
       "total_shards": 28,
       "target_rows": 155827,
       "total_rows": 155829,
-      "avg_out": 29171,
+      "avg_out": 30169,
       "p50_out": 131072,
       "p90_out": 131072,
-      "accept_pct": 66.4,
-      "trunc_pct": 0.44,
-      "empty_pct": 0.39
+      "accept_pct": 64.6,
+      "trunc_pct": 0.3,
+      "empty_pct": 0.3
     },
     {
       "priority": 2,
@@ -2638,12 +2638,12 @@
       "total_shards": 10,
       "target_rows": 172940,
       "total_rows": 172944,
-      "avg_out": 17061,
-      "p50_out": 21498,
+      "avg_out": 20526,
+      "p50_out": 20266,
       "p90_out": 32768,
-      "accept_pct": 71.6,
-      "trunc_pct": 17.4,
-      "empty_pct": 13.96
+      "accept_pct": 67.9,
+      "trunc_pct": 28.34,
+      "empty_pct": 27.81
     },
     {
       "priority": 3,
@@ -2655,10 +2655,10 @@
       "total_shards": 43,
       "target_rows": 1004249,
       "total_rows": 1004249,
-      "avg_out": 1639,
-      "p50_out": 882,
+      "avg_out": 1627,
+      "p50_out": 880,
       "p90_out": 4427,
-      "accept_pct": 72.5,
+      "accept_pct": 72.0,
       "trunc_pct": 0.0,
       "empty_pct": 0.01
     },
@@ -2689,10 +2689,10 @@
       "total_shards": 72,
       "target_rows": 485206,
       "total_rows": 485206,
-      "avg_out": 20591,
+      "avg_out": 20296,
       "p50_out": 131072,
       "p90_out": 131072,
-      "accept_pct": 60.1,
+      "accept_pct": 60.2,
       "trunc_pct": 0.03,
       "empty_pct": 0.01
     },
@@ -2706,12 +2706,12 @@
       "total_shards": 8,
       "target_rows": 501183,
       "total_rows": 501183,
-      "avg_out": 6274,
-      "p50_out": 4007,
-      "p90_out": 14727,
-      "accept_pct": 69.0,
-      "trunc_pct": 0.49,
-      "empty_pct": 0.35
+      "avg_out": 0,
+      "p50_out": 0,
+      "p90_out": 0,
+      "accept_pct": 0.0,
+      "trunc_pct": 0.0,
+      "empty_pct": 0.0
     },
     {
       "priority": 7,
@@ -2774,12 +2774,12 @@
       "total_shards": 8,
       "target_rows": 212753,
       "total_rows": 212753,
-      "avg_out": 6432,
+      "avg_out": 6464,
       "p50_out": 4498,
       "p90_out": 15525,
-      "accept_pct": 69.9,
-      "trunc_pct": 0.66,
-      "empty_pct": 0.76
+      "accept_pct": 69.8,
+      "trunc_pct": 0.63,
+      "empty_pct": 0.71
     },
     {
       "priority": 11,
@@ -2808,12 +2808,12 @@
       "total_shards": 8,
       "target_rows": 378091,
       "total_rows": 378091,
-      "avg_out": 2608,
+      "avg_out": 2618,
       "p50_out": 1925,
       "p90_out": 5326,
-      "accept_pct": 66.2,
-      "trunc_pct": 0.03,
-      "empty_pct": 0.03
+      "accept_pct": 66.1,
+      "trunc_pct": 0.06,
+      "empty_pct": 0.06
     },
     {
       "priority": 13,
@@ -2825,10 +2825,10 @@
       "total_shards": 8,
       "target_rows": 67706,
       "total_rows": 67706,
-      "avg_out": 7097,
-      "p50_out": 5866,
-      "p90_out": 30433,
-      "accept_pct": 66.0,
+      "avg_out": 7055,
+      "p50_out": 4411,
+      "p90_out": 15909,
+      "accept_pct": 66.1,
       "trunc_pct": 0.0,
       "empty_pct": 0.0
     },
@@ -2842,10 +2842,10 @@
       "total_shards": 8,
       "target_rows": 27581,
       "total_rows": 27581,
-      "avg_out": 18593,
-      "p50_out": 38755,
+      "avg_out": 16649,
+      "p50_out": 18840,
       "p90_out": 90088,
-      "accept_pct": 54.5,
+      "accept_pct": 55.4,
       "trunc_pct": 0.0,
       "empty_pct": 0.0
     },
@@ -2859,12 +2859,12 @@
       "total_shards": 8,
       "target_rows": 136552,
       "total_rows": 136552,
-      "avg_out": 5549,
-      "p50_out": 3945,
-      "p90_out": 14394,
-      "accept_pct": 66.2,
-      "trunc_pct": 0.99,
-      "empty_pct": 0.99
+      "avg_out": 5073,
+      "p50_out": 3350,
+      "p90_out": 11179,
+      "accept_pct": 66.9,
+      "trunc_pct": 0.85,
+      "empty_pct": 0.85
     },
     {
       "priority": 16,
@@ -2876,10 +2876,10 @@
       "total_shards": 9,
       "target_rows": 105573,
       "total_rows": 105573,
-      "avg_out": 10139,
+      "avg_out": 10484,
       "p50_out": 7160,
       "p90_out": 23422,
-      "accept_pct": 65.5,
+      "accept_pct": 65.2,
       "trunc_pct": 0.0,
       "empty_pct": 0.0
     },
@@ -2893,12 +2893,12 @@
       "total_shards": 8,
       "target_rows": 58343,
       "total_rows": 58343,
-      "avg_out": 24215,
-      "p50_out": 110251,
+      "avg_out": 24360,
+      "p50_out": 94422,
       "p90_out": 114036,
-      "accept_pct": 56.1,
-      "trunc_pct": 0.15,
-      "empty_pct": 0.22
+      "accept_pct": 56.0,
+      "trunc_pct": 0.19,
+      "empty_pct": 0.3
     },
     {
       "priority": 18,
@@ -2927,12 +2927,12 @@
       "total_shards": 24,
       "target_rows": 115618,
       "total_rows": 115618,
-      "avg_out": 28009,
+      "avg_out": 27856,
       "p50_out": 131072,
       "p90_out": 131072,
-      "accept_pct": 57.9,
-      "trunc_pct": 0.41,
-      "empty_pct": 0.34
+      "accept_pct": 58.0,
+      "trunc_pct": 0.48,
+      "empty_pct": 0.4
     },
     {
       "priority": 20,
@@ -2944,10 +2944,10 @@
       "total_shards": 38,
       "target_rows": 235939,
       "total_rows": 235939,
-      "avg_out": 12052,
+      "avg_out": 12071,
       "p50_out": 104824,
       "p90_out": 104824,
-      "accept_pct": 65.2,
+      "accept_pct": 65.1,
       "trunc_pct": 0.01,
       "empty_pct": 0.01
     },
@@ -2961,10 +2961,10 @@
       "total_shards": 26,
       "target_rows": 175279,
       "total_rows": 175279,
-      "avg_out": 11381,
-      "p50_out": 91583,
-      "p90_out": 91583,
-      "accept_pct": 64.9,
+      "avg_out": 11340,
+      "p50_out": 8768,
+      "p90_out": 24669,
+      "accept_pct": 65.0,
       "trunc_pct": 0.05,
       "empty_pct": 0.05
     },
@@ -2978,11 +2978,11 @@
       "total_shards": 57,
       "target_rows": 118158,
       "total_rows": 118158,
-      "avg_out": 15238,
+      "avg_out": 15277,
       "p50_out": 79357,
       "p90_out": 79357,
-      "accept_pct": 61.6,
-      "trunc_pct": 0.09,
+      "accept_pct": 61.7,
+      "trunc_pct": 0.12,
       "empty_pct": 1.57
     },
     {
@@ -2995,12 +2995,12 @@
       "total_shards": 137,
       "target_rows": 243355,
       "total_rows": 243355,
-      "avg_out": 6877,
+      "avg_out": 6872,
       "p50_out": 6467,
       "p90_out": 15188,
       "accept_pct": 68.0,
       "trunc_pct": 0.0,
-      "empty_pct": 3.47
+      "empty_pct": 3.45
     },
     {
       "priority": 24,
@@ -3012,12 +3012,12 @@
       "total_shards": 90,
       "target_rows": 163722,
       "total_rows": 163722,
-      "avg_out": 6482,
+      "avg_out": 6501,
       "p50_out": 7438,
       "p90_out": 14818,
-      "accept_pct": 67.8,
+      "accept_pct": 67.7,
       "trunc_pct": 0.0,
-      "empty_pct": 4.97
+      "empty_pct": 4.87
     },
     {
       "priority": 25,
@@ -3029,12 +3029,12 @@
       "total_shards": 9,
       "target_rows": 332027,
       "total_rows": 332027,
-      "avg_out": 3578,
-      "p50_out": 2488,
-      "p90_out": 7976,
-      "accept_pct": 67.3,
+      "avg_out": 3478,
+      "p50_out": 2352,
+      "p90_out": 7368,
+      "accept_pct": 67.4,
       "trunc_pct": 0.0,
-      "empty_pct": 0.05
+      "empty_pct": 0.0
     },
     {
       "priority": 26,
@@ -3063,9 +3063,9 @@
       "total_shards": 8,
       "target_rows": 69857,
       "total_rows": 69857,
-      "avg_out": 6972,
-      "p50_out": 16819,
-      "p90_out": 26617,
+      "avg_out": 6938,
+      "p50_out": 5003,
+      "p90_out": 19773,
       "accept_pct": 65.9,
       "trunc_pct": 0.0,
       "empty_pct": 0.0
@@ -3097,10 +3097,10 @@
       "total_shards": 8,
       "target_rows": 59710,
       "total_rows": 59710,
-      "avg_out": 9865,
+      "avg_out": 18557,
       "p50_out": 22722,
       "p90_out": 27389,
-      "accept_pct": 66.3,
+      "accept_pct": 60.4,
       "trunc_pct": 0.0,
       "empty_pct": 0.0
     },
@@ -3114,12 +3114,12 @@
       "total_shards": 8,
       "target_rows": 83044,
       "total_rows": 83044,
-      "avg_out": 7462,
+      "avg_out": 10432,
       "p50_out": 10370,
-      "p90_out": 15581,
-      "accept_pct": 66.7,
-      "trunc_pct": 1.28,
-      "empty_pct": 1.28
+      "p90_out": 13482,
+      "accept_pct": 67.1,
+      "trunc_pct": 0.0,
+      "empty_pct": 0.0
     },
     {
       "priority": 31,
@@ -3131,12 +3131,12 @@
       "total_shards": 8,
       "target_rows": 298512,
       "total_rows": 298512,
-      "avg_out": 4344,
-      "p50_out": 981,
-      "p90_out": 13344,
-      "accept_pct": 63.2,
-      "trunc_pct": 3.63,
-      "empty_pct": 3.63
+      "avg_out": 0,
+      "p50_out": 0,
+      "p90_out": 0,
+      "accept_pct": 0.0,
+      "trunc_pct": 0.0,
+      "empty_pct": 0.0
     },
     {
       "priority": 32,
@@ -3148,10 +3148,10 @@
       "total_shards": 13,
       "target_rows": 288313,
       "total_rows": 288313,
-      "avg_out": 4263,
+      "avg_out": 80849,
       "p50_out": 80849,
       "p90_out": 80849,
-      "accept_pct": 64.0,
+      "accept_pct": 50.0,
       "trunc_pct": 0.0,
       "empty_pct": 0.0
     },
