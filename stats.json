@@ -1,20 +1,20 @@
 {
   "ready": true,
   "title": "SO3-Mid v5.5.0 · Remy-33 DS1017 + GT-BoN Regen (SGLang Router: manual + min_load)",
-  "updated_at": "2026-12-11 19:14:06 KST",
+  "updated_at": "2026-12-11 19:14:52 KST",
   "manifest_group": "remy33_optionA",
   "num_clients": 0,
   "elapsed_min": 0.0,
-  "router_registered": 0,
-  "router_healthy": 0,
+  "router_registered": 1,
+  "router_healthy": 1,
   "router_inflight": 0,
   "router_load_min": 0,
   "router_load_max": 0,
-  "servers_unique": 0,
-  "servers_ready": 0,
-  "active_gpus": 0,
+  "servers_unique": 1,
+  "servers_ready": 1,
+  "active_gpus": 8,
   "inflight": 0,
-  "capacity": 0,
+  "capacity": 3072,
   "server_30s_tps": 0,
   "win60s_tps": 0,
   "avg_tps": 0,
@@ -42,7 +42,37 @@
       "empty_pct": 0.0
     }
   },
-  "nodes_detail": [],
+  "nodes_detail": [
+    {
+      "status": "ready",
+      "error": null,
+      "host": "c36f-c02-6-gpu060",
+      "ep": 8,
+      "ready_ranks": 8,
+      "load_s": 949.69,
+      "max_num_seqs_per_gpu": 384,
+      "node_capacity": 3072,
+      "in_flight_total": 0,
+      "in_flight_per_rank": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "completed": 0,
+      "out_tokens_total": 0,
+      "rolling_30s_node_tps": 0.0,
+      "rolling_30s_gpu_tps": 0.0,
+      "accept_pct": 0.0,
+      "router_healthy": true,
+      "router_load": 0,
+      "url": "http://10.61.2.26:8000"
+    }
+  ],
   "datasets": [
     {
       "priority": 1,
@@ -973,6 +1003,69 @@
       "win60": 0,
       "srv30": 0,
       "nodes": 0,
+      "rows": 0
+    },
+    {
+      "t": "19:14:07",
+      "win60": 0,
+      "srv30": 0,
+      "nodes": 0,
+      "rows": 0
+    },
+    {
+      "t": "19:14:12",
+      "win60": 0,
+      "srv30": 0,
+      "nodes": 1,
+      "rows": 0
+    },
+    {
+      "t": "19:14:17",
+      "win60": 0,
+      "srv30": 0,
+      "nodes": 1,
+      "rows": 0
+    },
+    {
+      "t": "19:14:22",
+      "win60": 0,
+      "srv30": 0,
+      "nodes": 1,
+      "rows": 0
+    },
+    {
+      "t": "19:14:28",
+      "win60": 0,
+      "srv30": 0,
+      "nodes": 1,
+      "rows": 0
+    },
+    {
+      "t": "19:14:33",
+      "win60": 0,
+      "srv30": 0,
+      "nodes": 1,
+      "rows": 0
+    },
+    {
+      "t": "19:14:38",
+      "win60": 0,
+      "srv30": 0,
+      "nodes": 1,
+      "rows": 0
+    },
+    {
+      "t": "19:14:43",
+      "win60": 0,
+      "srv30": 0,
+      "nodes": 1,
+      "rows": 0
+    },
+    {
+      "t": "19:14:48",
+      "win60": 0,
+      "srv30": 0,
+      "nodes": 1,
       "rows": 0
     }
   ]
