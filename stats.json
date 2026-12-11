@@ -1,10 +1,10 @@
 {
   "ready": true,
   "title": "SO3-Mid v5.5.0 · Remy-33 DS1017 + GT-BoN Regen (SGLang Router: manual + min_load)",
-  "updated_at": "2026-12-11 22:17:20 KST",
+  "updated_at": "2026-12-11 22:17:36 KST",
   "manifest_group": "remy33_optionA",
   "num_clients": 12,
-  "elapsed_min": 16.5,
+  "elapsed_min": 16.8,
   "router_registered": 86,
   "router_healthy": 86,
   "router_inflight": 7,
@@ -13,15 +13,15 @@
   "servers_unique": 86,
   "servers_ready": 86,
   "active_gpus": 688,
-  "inflight": 15,
+  "inflight": 12,
   "capacity": 132096,
   "server_30s_tps": 30584,
-  "win60s_tps": 44198,
-  "avg_tps": 949083,
+  "win60s_tps": 48752,
+  "avg_tps": 946037,
   "node_tps": 356,
   "gpu_tps": 44,
-  "session_out_tokens": 914529273,
-  "avg_out": 9203,
+  "session_out_tokens": 914922489,
+  "avg_out": 9207,
   "target_rows": 7392464,
   "total_rows_done": 7392455,
   "progress_pct": 100.0,
@@ -32,14 +32,14 @@
   "eta_clock": "12-11 22:17 KST",
   "accept_pct": 63.4,
   "trunc_pct": 0.93,
-  "empty_pct": 0.98,
+  "empty_pct": 0.99,
   "per_mode": {
     "max": {
       "rows": 2223970,
-      "avg_out": 12344,
+      "avg_out": 12354,
       "accept_pct": 60.4,
-      "trunc_pct": 0.07,
-      "empty_pct": 0.12
+      "trunc_pct": 0.08,
+      "empty_pct": 0.13
     },
     "high": {
       "rows": 2282534,
@@ -2563,12 +2563,12 @@
       "total_shards": 28,
       "target_rows": 155827,
       "total_rows": 155827,
-      "avg_out": 29402,
+      "avg_out": 29452,
       "p50_out": 131072,
       "p90_out": 131072,
       "accept_pct": 66.3,
-      "trunc_pct": 0.39,
-      "empty_pct": 0.34
+      "trunc_pct": 0.44,
+      "empty_pct": 0.39
     },
     {
       "priority": 2,
@@ -2869,12 +2869,12 @@
       "total_shards": 24,
       "target_rows": 115618,
       "total_rows": 115610,
-      "avg_out": 27954,
+      "avg_out": 28025,
       "p50_out": 131072,
       "p90_out": 131072,
       "accept_pct": 57.9,
-      "trunc_pct": 0.31,
-      "empty_pct": 0.24
+      "trunc_pct": 0.38,
+      "empty_pct": 0.31
     },
     {
       "priority": 20,
