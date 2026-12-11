@@ -95,7 +95,7 @@
   </div>
 
 <script>
-const API_URL = 'https://raw.githubusercontent.com/terry-eo/ds1017-regen/main/stats.json';
+const API_URL = 'https://ffa9995b1a35bf.app.lhr.life/api/stats';
 let sortKey = 'priority', sortAsc = true, lastData = null;
 const fmt = n => Number(n||0).toLocaleString('en-US');
 function sortBy(k){ if(sortKey===k) sortAsc=!sortAsc; else { sortKey=k; sortAsc=(k==='name'||k==='priority'); } if(lastData) renderDs(lastData.datasets); }
