@@ -1,7 +1,7 @@
 {
   "ready": true,
   "title": "SO3-Mid v5.5.0 · Remy-33 DS1017 + GT-BoN Regen (SGLang Router: manual + min_load)",
-  "updated_at": "2026-12-11 23:48:38 KST",
+  "updated_at": "2026-12-11 23:49:02 KST",
   "manifest_group": "remy33_optionA",
   "num_clients": 0,
   "elapsed_min": 0.0,
@@ -2478,20 +2478,6 @@
     }
   ],
   "history": [
-    {
-      "t": "20:33:36",
-      "win60": 6288165,
-      "srv30": 6360298,
-      "nodes": 101,
-      "rows": 2248432
-    },
-    {
-      "t": "20:33:42",
-      "win60": 6343570,
-      "srv30": 6346271,
-      "nodes": 101,
-      "rows": 2248432
-    },
     {
       "t": "20:34:04",
       "win60": 6337690,
@@ -7513,6 +7499,20 @@
     },
     {
       "t": "23:48:34",
+      "win60": 0,
+      "srv30": 0,
+      "nodes": 64,
+      "rows": 7392470
+    },
+    {
+      "t": "23:48:40",
+      "win60": 0,
+      "srv30": 0,
+      "nodes": 64,
+      "rows": 7392470
+    },
+    {
+      "t": "23:48:46",
       "win60": 0,
       "srv30": 0,
       "nodes": 64,
