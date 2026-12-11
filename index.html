@@ -30,7 +30,8 @@
   tr:hover { background:#182233; }
   .tag { padding:1px 6px; border-radius:4px; font-size:11px; font-weight:600; display:inline-block; }
   .t-high, .t-1-turn { background:#1f6feb33; color:#79c0ff; }
-  .t-3-turn { background:#bc8cff33; color:#d2a8ff; }
+  .t-max, .t-3-turn { background:#bc8cff33; color:#d2a8ff; }
+  .t-nothink { background:#23863633; color:#7ee787; }
   .nodes-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(175px,1fr)); gap:8px; }
   .node-box { background:#0f1520; border:1px solid var(--border); border-radius:8px; padding:8px 10px; font-size:11px; }
   .node-box.ready { border-left:3px solid var(--green); }
@@ -40,7 +41,7 @@
 </style>
 </head>
 <body>
-  <h1>DS1017 Low→High Regen Dashboard <span class="badge ok">SGLang Router · manual + min_load</span></h1>
+  <h1>SO3-Mid v5.5.0 · Remy-33 DS1017 Regen Dashboard <span class="badge ok">0731 → DS1017 · max(100→high) / high(75) / nothink · GT-BoN</span></h1>
   <div class="sub" id="subLine">Loading telemetry...</div>
 
   <div class="grid">
@@ -137,7 +138,7 @@ function renderDs(list){
   document.getElementById('dsBody').innerHTML = arr.map(d=>`
     <tr>
       <td>${d.priority}</td>
-      <td><span class="tag t-${d.mode}">${d.mode}</span></td>
+      <td><span class="tag t-${d.mode_key||d.mode}">${d.mode}</span></td>
       <td>${d.done_shards}/${d.total_shards}</td>
       <td><b>${fmt(d.total_rows)}</b> / ${fmt(d.target_rows)}</td>
       <td>${fmt(d.avg_out)}</td>
@@ -146,7 +147,7 @@ function renderDs(list){
       <td>${Number(d.accept_pct||0).toFixed(1)}%</td>
       <td>${Number(d.trunc_pct||0).toFixed(2)}%</td>
       <td>${Number(d.empty_pct||0).toFixed(2)}%</td>
-      <td style="font-family:monospace">${d.name}</td>
+      <td style="font-family:monospace" title="source: ${d.src_name||''}">${d.name}</td>
     </tr>`).join('');
 }
 
@@ -166,7 +167,7 @@ async function poll(){
     const d = await r.json();
     lastData = d;
     document.getElementById('subLine').textContent =
-      `Updated ${d.updated_at} | group=${d.manifest_group} | ${d.num_clients} clients | elapsed ${d.elapsed_min}m | v5.5.0 · high(21) + nothink(12) + GT-BoN(7) · elastic 94n+`;
+      `Updated ${d.updated_at} | group=${d.manifest_group} | ${d.num_clients} clients | elapsed ${d.elapsed_min}m | 0731→DS1017: max(9, 100→high) + high(12, 75) + nothink(12) + GT-BoN(7) · no-decontam · elastic 102n`;
     document.getElementById('kNodes').textContent = `${d.router_healthy} / ${d.servers_unique} (${d.active_gpus}G)`;
     document.getElementById('kInflight').textContent = `In-flight: ${fmt(d.inflight)} / ${fmt(d.capacity)}`;
     document.getElementById('kSrvTps').textContent = `${(d.server_30s_tps/1e6).toFixed(2)}M tok/s`;
