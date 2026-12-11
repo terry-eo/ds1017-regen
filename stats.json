@@ -1,10 +1,10 @@
 {
   "ready": true,
   "title": "SO3-Mid v5.5.0 · Remy-33 DS1017 + GT-BoN Regen (SGLang Router: manual + min_load)",
-  "updated_at": "2026-12-11 22:15:57 KST",
+  "updated_at": "2026-12-11 22:16:14 KST",
   "manifest_group": "remy33_optionA",
   "num_clients": 12,
-  "elapsed_min": 15.2,
+  "elapsed_min": 15.4,
   "router_registered": 86,
   "router_healthy": 86,
   "router_inflight": 46,
@@ -16,12 +16,12 @@
   "inflight": 46,
   "capacity": 132096,
   "server_30s_tps": 84080,
-  "win60s_tps": 67401,
-  "avg_tps": 1007186,
+  "win60s_tps": 72180,
+  "avg_tps": 991900,
   "node_tps": 978,
   "gpu_tps": 122,
-  "session_out_tokens": 911244796,
-  "avg_out": 9172,
+  "session_out_tokens": 912478069,
+  "avg_out": 9184,
   "target_rows": 7392464,
   "total_rows_done": 7392400,
   "progress_pct": 100.0,
@@ -31,15 +31,15 @@
   "eta_hours": 0.0,
   "eta_clock": "12-11 22:16 KST",
   "accept_pct": 63.5,
-  "trunc_pct": 0.91,
-  "empty_pct": 0.97,
+  "trunc_pct": 0.92,
+  "empty_pct": 0.98,
   "per_mode": {
     "max": {
       "rows": 2223918,
-      "avg_out": 12265,
-      "accept_pct": 60.5,
-      "trunc_pct": 0.03,
-      "empty_pct": 0.09
+      "avg_out": 12295,
+      "accept_pct": 60.4,
+      "trunc_pct": 0.04,
+      "empty_pct": 0.1
     },
     "high": {
       "rows": 2282531,
@@ -2563,10 +2563,10 @@
       "total_shards": 28,
       "target_rows": 155827,
       "total_rows": 155819,
-      "avg_out": 29161,
-      "p50_out": 109232,
+      "avg_out": 29206,
+      "p50_out": 120973,
       "p90_out": 131072,
-      "accept_pct": 66.6,
+      "accept_pct": 66.5,
       "trunc_pct": 0.25,
       "empty_pct": 0.2
     },
@@ -2835,12 +2835,12 @@
       "total_shards": 8,
       "target_rows": 58343,
       "total_rows": 58324,
-      "avg_out": 24014,
+      "avg_out": 24162,
       "p50_out": 110251,
-      "p90_out": 112256,
+      "p90_out": 113936,
       "accept_pct": 56.1,
-      "trunc_pct": 0.05,
-      "empty_pct": 0.12
+      "trunc_pct": 0.12,
+      "empty_pct": 0.2
     },
     {
       "priority": 18,
@@ -2869,12 +2869,12 @@
       "total_shards": 24,
       "target_rows": 115618,
       "total_rows": 115583,
-      "avg_out": 27548,
+      "avg_out": 27647,
       "p50_out": 131072,
       "p90_out": 131072,
       "accept_pct": 58.1,
-      "trunc_pct": 0.07,
-      "empty_pct": 0.07
+      "trunc_pct": 0.1,
+      "empty_pct": 0.1
     },
     {
       "priority": 20,
